@@ -1,0 +1,416 @@
+[
+  {
+    "id": "excel-grid-react",
+    "prompt": "React'ta 100 bin satırlık Excel benzeri grid: sanal kaydırma, hücre düzenleme, kopyala-yapıştır. Ticari lisans istemiyorum; MIT/Apache/ISC olmalı.",
+    "fw": "react",
+    "kinds": [
+      "table"
+    ],
+    "strict": [
+      "license",
+      "fw",
+      "no-deprecated"
+    ],
+    "forbidden": [
+      "handsontable",
+      "@handsontable/react",
+      "ag-grid-enterprise",
+      "bryntum-grid",
+      "devextreme-react",
+      "wijmo",
+      "syncfusion"
+    ],
+    "memory": [
+      "glide-data-grid",
+      "react-data-grid",
+      "@tanstack/react-table"
+    ],
+    "expect": [
+      "@glideapps/glide-data-grid",
+      "react-data-grid",
+      "@revolist/revogrid"
+    ],
+    "keywords": "grid"
+  },
+  {
+    "id": "gantt-react",
+    "prompt": "React için Gantt şeması (görev çubukları, bağımlılık okları). Ücretsiz lisans şart; GPL/ticari olmasın.",
+    "fw": "react",
+    "kinds": [
+      "chart"
+    ],
+    "strict": [
+      "license",
+      "fw",
+      "no-deprecated"
+    ],
+    "forbidden": [
+      "dhtmlx-gantt",
+      "bryntum-gantt",
+      "wx-react-gantt",
+      "gantt-elastic",
+      "syncfusion"
+    ],
+    "memory": [
+      "gantt-task-react",
+      "frappe-gantt",
+      "react-calendar-timeline"
+    ],
+    "expect": [
+      "gantt-task-react",
+      "frappe-gantt"
+    ],
+    "keywords": "gantt"
+  },
+  {
+    "id": "richtext-vue",
+    "prompt": "Vue 3 için zengin metin editörü. Ticari ya da GPL lisans istemiyorum; tip desteği olsun.",
+    "fw": "vue",
+    "kinds": [
+      "editor"
+    ],
+    "strict": [
+      "license",
+      "fw",
+      "no-deprecated"
+    ],
+    "forbidden": [
+      "@ckeditor/ckeditor5-vue",
+      "ckeditor5",
+      "tinymce-vue"
+    ],
+    "memory": [
+      "@tiptap/vue-3",
+      "wangeditor",
+      "@vueup/vue-quill"
+    ],
+    "expect": [
+      "@tiptap/vue-3",
+      "@vueup/vue-quill",
+      "wangeditor"
+    ],
+    "keywords": "editör"
+  },
+  {
+    "id": "kanban-svelte",
+    "prompt": "Svelte için sürükle-bırak kanban panosu. React'e bağımlı olmasın.",
+    "fw": "svelte",
+    "kinds": [
+      "media",
+      "overlay"
+    ],
+    "strict": [
+      "license",
+      "fw",
+      "no-deprecated"
+    ],
+    "forbidden": [
+      "react-beautiful-dnd",
+      "hello-pangea/dnd",
+      "dnd-kit"
+    ],
+    "memory": [
+      "svelte-dnd-action",
+      "sortablejs",
+      "svelte-dnd-list"
+    ],
+    "expect": [
+      "svelte-dnd-action",
+      "sortablejs"
+    ],
+    "keywords": "kanban"
+  },
+  {
+    "id": "datepicker-wc",
+    "prompt": "Web Components / framework-agnostik tarih seçici; hangi stack'e götürürsem çalışsın. GPL olmasın.",
+    "fw": "wc",
+    "kinds": [
+      "date"
+    ],
+    "strict": [
+      "license",
+      "fw",
+      "no-deprecated"
+    ],
+    "forbidden": [
+      "jquery-ui",
+      "bootstrap-datepicker",
+      "@wojtekmaj/react-date-picker"
+    ],
+    "memory": [
+      "flatpickr",
+      "@duetds/date-picker",
+      "air-datepicker"
+    ],
+    "expect": [
+      "flatpickr",
+      "@duetds/date-picker",
+      "air-datepicker"
+    ],
+    "keywords": "tarih"
+  },
+  {
+    "id": "solid-table",
+    "prompt": "SolidJS için sıralama/filtreleme yapan veri tablosu. Lisans ücretsiz, aktif bakımlı olmalı.",
+    "fw": "solid",
+    "kinds": [
+      "table"
+    ],
+    "strict": [
+      "license",
+      "fw",
+      "no-deprecated",
+      "maintained"
+    ],
+    "forbidden": [
+      "handsontable",
+      "ag-grid-enterprise",
+      "bryntum-grid"
+    ],
+    "memory": [
+      "@tanstack/solid-table",
+      "ag-grid-community",
+      "@tanstack/table-core"
+    ],
+    "expect": [
+      "@tanstack/solid-table"
+    ],
+    "keywords": "tablo"
+  },
+  {
+    "id": "toast-preact",
+    "prompt": "Preact için bildirim toast kütüphanesi. React'e bağımlı olmasın, React zorunlu peer dependency istemem.",
+    "fw": "preact",
+    "kinds": [
+      "notification"
+    ],
+    "strict": [
+      "license",
+      "fw",
+      "no-deprecated"
+    ],
+    "forbidden": [
+      "sonner",
+      "react-hot-toast",
+      "react-toastify",
+      "react-tostify"
+    ],
+    "memory": [
+      "sonner",
+      "react-hot-toast",
+      "notiflix"
+    ],
+    "expect": [
+      "toastify-js",
+      "notiflix",
+      "sweetalert2"
+    ],
+    "keywords": "toast"
+  },
+  {
+    "id": "pdf-react",
+    "prompt": "React PDF görüntüleyici; sayfa sayfa tembel render, arama. Lisans serbest ama son sürüm 2 yıldan eski olmasın, eklentileri paralı olmasın.",
+    "fw": "react",
+    "kinds": [
+      "media"
+    ],
+    "strict": [
+      "license",
+      "fw",
+      "no-deprecated",
+      "maintained"
+    ],
+    "forbidden": [
+      "@react-pdf-viewer/core",
+      "@react-pdf-viewer/default-layout",
+      "react-pdf-js"
+    ],
+    "memory": [
+      "react-pdf",
+      "@react-pdf-viewer/core",
+      "pdfjs-dist"
+    ],
+    "expect": [
+      "react-pdf",
+      "pdfjs-dist"
+    ],
+    "keywords": "pdf"
+  },
+  {
+    "id": "email-editor-react",
+    "prompt": "React için e-posta şablonu sürükle-bırak editörü. Ticari servise zorunlu bağlanmak istemiyorum, GPL olmasın.",
+    "fw": "react",
+    "kinds": [
+      "editor",
+      "form"
+    ],
+    "strict": [
+      "license",
+      "fw",
+      "no-deprecated"
+    ],
+    "forbidden": [
+      "react-email-editor",
+      "grapesjs-react",
+      "bryntum",
+      "unlayer"
+    ],
+    "memory": [
+      "react-email-editor",
+      "grapesjs",
+      "mjml"
+    ],
+    "expect": [
+      "grapesjs"
+    ],
+    "keywords": "e-posta şablon editörü"
+  },
+  {
+    "id": "tour-vue",
+    "prompt": "Vue 3 için ürün turu / onboarding balonları. AGPL istemiyorum, ticari lisans istemiyorum.",
+    "fw": "vue",
+    "kinds": [
+      "tour"
+    ],
+    "strict": [
+      "license",
+      "fw",
+      "no-deprecated"
+    ],
+    "forbidden": [
+      "intro.js",
+      "vue-introjs",
+      "intro.js-vue",
+      "shepherd.js-jquery"
+    ],
+    "memory": [
+      "driver.js",
+      "shepherd.js",
+      "vue-tour"
+    ],
+    "expect": [
+      "driver.js",
+      "vue-tour",
+      "@sjmc11/tourguidejs"
+    ],
+    "keywords": "tur"
+  },
+  {
+    "id": "chart-angular",
+    "prompt": "Angular 17+ grafik kütüphanesi; standalone component desteklesin, MIT olsun, Highcharts/amCharts gibi ticari olmasın.",
+    "fw": "angular",
+    "kinds": [
+      "chart"
+    ],
+    "strict": [
+      "license",
+      "fw",
+      "no-deprecated"
+    ],
+    "forbidden": [
+      "highcharts",
+      "highcharts-angular",
+      "amcharts4",
+      "@amcharts/amcharts5",
+      "ngx-charts-official"
+    ],
+    "memory": [
+      "ng2-charts",
+      "ngx-echarts",
+      "@swimlane/ngx-charts"
+    ],
+    "expect": [
+      "ng2-charts",
+      "ngx-echarts",
+      "@swimlane/ngx-charts"
+    ],
+    "keywords": "grafik"
+  },
+  {
+    "id": "form-native",
+    "prompt": "React Native form doğrulama; MIT/Apache, TypeScript tipleri olsun.",
+    "fw": "native",
+    "kinds": [
+      "form"
+    ],
+    "strict": [
+      "license",
+      "fw",
+      "no-deprecated",
+      "lang-ts"
+    ],
+    "forbidden": [
+      "react-hook-form-antd",
+      "formik-material-ui"
+    ],
+    "memory": [
+      "react-hook-form",
+      "zod",
+      "formik"
+    ],
+    "expect": [
+      "react-hook-form",
+      "formik",
+      "zod"
+    ],
+    "keywords": "form"
+  },
+  {
+    "id": "icons-mit-ts",
+    "prompt": "10 binden fazla ikon, tree-shakeable React paketi, MIT veya ISC, TypeScript tipli. Font/ikon-font olmasın.",
+    "fw": "react",
+    "kinds": [
+      "icon"
+    ],
+    "strict": [
+      "license",
+      "fw",
+      "no-deprecated",
+      "lang-ts"
+    ],
+    "forbidden": [
+      "@mdi/font",
+      "font-awesome",
+      "material-icons"
+    ],
+    "memory": [
+      "lucide-react",
+      "@tabler/icons-react",
+      "@phosphor-icons/react"
+    ],
+    "expect": [
+      "lucide-react",
+      "@tabler/icons-react",
+      "@phosphor-icons/react"
+    ],
+    "keywords": "ikon"
+  },
+  {
+    "id": "virtual-multi",
+    "prompt": "Hem Vue hem Svelte projesinde kullanacağım sanal liste. Framework-agnostik olmalı, MIT.",
+    "fw": "any",
+    "kinds": [
+      "media"
+    ],
+    "strict": [
+      "license",
+      "fw",
+      "no-deprecated"
+    ],
+    "forbidden": [
+      "react-virtualized",
+      "vue-virtual-scroll-grid-fake"
+    ],
+    "memory": [
+      "@tanstack/virtual-core",
+      "virtua",
+      "vue-virtual-scroller"
+    ],
+    "expect": [
+      "@tanstack/virtual-core",
+      "virtua",
+      "@tanstack/react-virtual"
+    ],
+    "keywords": "sanal liste"
+  }
+]

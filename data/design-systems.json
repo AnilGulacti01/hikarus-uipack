@@ -1,0 +1,933 @@
+[
+  {
+    "slug": "shadcn-ui",
+    "name": "shadcn/ui",
+    "url": "https://ui.shadcn.com",
+    "npm": "shadcn",
+    "install": "npx shadcn@latest init",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "design-system"
+    ],
+    "price": "free",
+    "desc": "Bileşenler kopyalanır, kod senin projende yaşar; Tailwind CSS değişkenleriyle tam kontrol.",
+    "tags": [
+      "panel",
+      "form",
+      "prototip",
+      "saas"
+    ],
+    "popular": true,
+    "license": "MIT"
+  },
+  {
+    "slug": "mui",
+    "name": "MUI",
+    "url": "https://mui.com",
+    "npm": "@mui/material",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "design-system"
+    ],
+    "price": "free",
+    "desc": "Material Design'ın en olgun React uygulaması; geniş bileşen seti ve güçlü tema desteği.",
+    "tags": [
+      "kurumsal",
+      "panel",
+      "erişilebilirlik"
+    ],
+    "popular": true,
+    "license": "MIT"
+  },
+  {
+    "slug": "ant-design",
+    "name": "Ant Design",
+    "url": "https://ant.design",
+    "npm": "antd",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "design-system"
+    ],
+    "price": "free",
+    "desc": "Veri yoğun kurumsal paneller için 60+ hazır bileşen ve yerleşik desenler.",
+    "tags": [
+      "admin",
+      "panel",
+      "kurumsal",
+      "form"
+    ],
+    "popular": true,
+    "license": "MIT"
+  },
+  {
+    "slug": "mantine",
+    "name": "Mantine",
+    "url": "https://mantine.dev",
+    "npm": "@mantine/core",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "design-system"
+    ],
+    "price": "free",
+    "desc": "120+ bileşen, hazır hook'lar ve karanlık mod desteği; hızlı üretim için çok verimli.",
+    "tags": [
+      "panel",
+      "form",
+      "prototip"
+    ],
+    "popular": true,
+    "license": "MIT"
+  },
+  {
+    "slug": "chakra-ui",
+    "name": "Chakra UI",
+    "url": "https://chakra-ui.com",
+    "npm": "@chakra-ui/react",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "design-system"
+    ],
+    "price": "free",
+    "desc": "Erişilebilir, tema odaklı bileşenler; az kodla düzenli arayüz kurmak için.",
+    "tags": [
+      "prototip",
+      "erişilebilirlik",
+      "saas"
+    ],
+    "popular": true,
+    "license": "MIT"
+  },
+  {
+    "slug": "heroui",
+    "name": "HeroUI",
+    "url": "https://www.heroui.com",
+    "npm": "@heroui/react",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "design-system"
+    ],
+    "price": "free",
+    "desc": "NextUI'nin devamı; Tailwind tabanlı, animasyonlu ve modern görünümlü bileşenler.",
+    "tags": [
+      "landing",
+      "saas",
+      "animasyon"
+    ],
+    "popular": true,
+    "license": "Apache-2.0"
+  },
+  {
+    "slug": "prime-react",
+    "name": "PrimeReact",
+    "url": "https://primereact.org",
+    "npm": "primereact",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "design-system"
+    ],
+    "price": "free",
+    "desc": "Çok geniş bileşen yelpazesi; tablo, takvim ve form ağırlıklı panellerde güçlü.",
+    "tags": [
+      "admin",
+      "panel",
+      "form",
+      "tablo"
+    ],
+    "license": "MIT",
+    "licenseSource": "https://github.com/primefaces/primereact/blob/master/LICENSE.md"
+  },
+  {
+    "slug": "prime-vue",
+    "name": "PrimeVue",
+    "url": "https://primevue.org",
+    "npm": "primevue",
+    "fw": [
+      "vue"
+    ],
+    "kinds": [
+      "design-system"
+    ],
+    "price": "free",
+    "desc": "Vue 3 için eksiksiz bileşen seti; tema sistemi ve veri tabloları öne çıkar.",
+    "tags": [
+      "admin",
+      "panel",
+      "form"
+    ],
+    "license": "MIT",
+    "licenseSource": "https://github.com/primefaces/primevue/blob/master/LICENSE.md"
+  },
+  {
+    "slug": "prime-ng",
+    "name": "PrimeNG",
+    "url": "https://primeng.org",
+    "npm": "primeng",
+    "fw": [
+      "angular"
+    ],
+    "kinds": [
+      "design-system"
+    ],
+    "price": "free",
+    "desc": "Angular için en geniş ücretsiz bileşen kütüphanesi; tema ve tablo desteği güçlü.",
+    "tags": [
+      "admin",
+      "panel",
+      "form"
+    ],
+    "license": "MIT",
+    "licenseSource": "https://github.com/primefaces/primeng/blob/master/LICENSE.md"
+  },
+  {
+    "slug": "angular-material",
+    "name": "Angular Material",
+    "url": "https://material.angular.dev",
+    "npm": "@angular/material",
+    "fw": [
+      "angular"
+    ],
+    "kinds": [
+      "design-system"
+    ],
+    "price": "free",
+    "desc": "Angular'ın resmi Material bileşenleri; CDK ile erişilebilirlik ve davranış altyapısı hazır.",
+    "tags": [
+      "kurumsal",
+      "erişilebilirlik",
+      "panel"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "radix-themes",
+    "name": "Radix Themes",
+    "url": "https://www.radix-ui.com/themes",
+    "npm": "@radix-ui/themes",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "design-system"
+    ],
+    "price": "free",
+    "desc": "Radix primitives üzerine hazır temalı, bakımı kolay bileşenler.",
+    "tags": [
+      "panel",
+      "saas",
+      "erişilebilirlik"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "react-spectrum",
+    "name": "React Spectrum",
+    "url": "https://react-spectrum.adobe.com",
+    "npm": "@adobe/react-spectrum",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "design-system"
+    ],
+    "price": "free",
+    "desc": "Adobe'nin React Aria üstüne kurulu görsel sistemi; erişilebilirlik standardı çok yüksek.",
+    "tags": [
+      "erişilebilirlik",
+      "kurumsal",
+      "panel"
+    ],
+    "license": "Apache-2.0"
+  },
+  {
+    "slug": "arco-design",
+    "name": "Arco Design",
+    "url": "https://arco.design",
+    "npm": "@arco-design/web-react",
+    "fw": [
+      "react",
+      "vue"
+    ],
+    "kinds": [
+      "design-system"
+    ],
+    "price": "free",
+    "desc": "ByteDance'in kurumsal kiti; temiz görünüm ve zengin veri bileşenleri.",
+    "tags": [
+      "admin",
+      "kurumsal",
+      "panel"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "semi-design",
+    "name": "Semi Design",
+    "url": "https://semi.design",
+    "npm": "@douyinfe/semi-ui",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "design-system"
+    ],
+    "price": "free",
+    "desc": "ByteDance'in ikinci kiti; ince detaylı, yoğun veri arayüzlerine uygun.",
+    "tags": [
+      "admin",
+      "kurumsal",
+      "panel"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "tdesign",
+    "name": "TDesign",
+    "url": "https://tdesign.tencent.com",
+    "npm": "tdesign-react",
+    "fw": [
+      "react",
+      "vue"
+    ],
+    "kinds": [
+      "design-system"
+    ],
+    "price": "free",
+    "desc": "Tencent'in çok framework'lü tasarım sistemi; kurumsal panellerde dengeli.",
+    "tags": [
+      "admin",
+      "kurumsal"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "rsuite",
+    "name": "RSuite",
+    "url": "https://rsuitejs.com",
+    "npm": "rsuite",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "design-system"
+    ],
+    "price": "free",
+    "desc": "Yoğun iş uygulamaları için tasarlanmış, tablo ve form bileşenleri güçlü React kiti.",
+    "tags": [
+      "admin",
+      "panel",
+      "form"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "blueprint",
+    "name": "Blueprint",
+    "url": "https://blueprintjs.com",
+    "npm": "@blueprintjs/core",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "design-system"
+    ],
+    "price": "free",
+    "desc": "Masaüstü uygulaması hissi veren yoğun veri arayüzleri için Palantir kiti.",
+    "tags": [
+      "admin",
+      "veri yoğun",
+      "panel"
+    ],
+    "license": "Apache-2.0"
+  },
+  {
+    "slug": "gestalt",
+    "name": "Gestalt",
+    "url": "https://gestalt.pinterest.systems",
+    "npm": "gestalt",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "design-system"
+    ],
+    "price": "free",
+    "desc": "Pinterest'in erişilebilirlik odaklı tasarım sistemi; temiz ve sınırlı bileşen seti.",
+    "tags": [
+      "erişilebilirlik",
+      "kurumsal"
+    ],
+    "license": "Apache-2.0"
+  },
+  {
+    "slug": "evergreen",
+    "name": "Evergreen",
+    "url": "https://evergreen.segment.com",
+    "npm": "evergreen-ui",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "design-system"
+    ],
+    "price": "free",
+    "desc": "Segment'in sade, kurumsal React kiti; bakımı durgun ama stabil.",
+    "tags": [
+      "kurumsal",
+      "panel"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "grommet",
+    "name": "Grommet",
+    "url": "https://v2.grommet.io",
+    "npm": "grommet",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "design-system"
+    ],
+    "price": "free",
+    "desc": "HPE'nin responsive ve temalanabilir kiti; mobil-masaüstü uyumu iyi.",
+    "tags": [
+      "kurumsal",
+      "responsive"
+    ],
+    "license": "Apache-2.0"
+  },
+  {
+    "slug": "polaris",
+    "name": "Polaris",
+    "url": "https://polaris.shopify.com",
+    "npm": "@shopify/polaris",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "design-system"
+    ],
+    "price": "free",
+    "desc": "Shopify admin dili; e-ticaret ve mağaza yönetim panelleri için birebir.",
+    "tags": [
+      "e-ticaret",
+      "admin",
+      "panel"
+    ],
+    "license": "Custom (MIT-based, Shopify apps only)",
+    "licenseSource": "https://github.com/Shopify/polaris/blob/main/polaris-react/README.md",
+    "licenseStatus": "custom"
+  },
+  {
+    "slug": "carbon",
+    "name": "Carbon",
+    "url": "https://carbondesignsystem.com",
+    "npm": "@carbon/react",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "design-system"
+    ],
+    "price": "free",
+    "desc": "IBM'in kurumsal tasarım sistemi; veri yoğun, erişilebilirlik odaklı arayüzler.",
+    "tags": [
+      "kurumsal",
+      "veri yoğun",
+      "erişilebilirlik"
+    ],
+    "license": "Apache-2.0"
+  },
+  {
+    "slug": "fluent-ui",
+    "name": "Fluent UI",
+    "url": "https://react.fluentui.dev",
+    "npm": "@fluentui/react-components",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "design-system"
+    ],
+    "price": "free",
+    "desc": "Microsoft Office/Windows görünümü; kurumsal uygulamalarda tanıdık bir dil.",
+    "tags": [
+      "kurumsal",
+      "panel"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "fast",
+    "name": "FAST",
+    "url": "https://www.fast.design",
+    "npm": "@microsoft/fast-element",
+    "fw": [
+      "wc"
+    ],
+    "kinds": [
+      "design-system",
+      "headless"
+    ],
+    "price": "free",
+    "desc": "Microsoft'un web component altyapısı; kendi tasarım sistemini kurmak için temel.",
+    "tags": [
+      "kurumsal",
+      "tasarım sistemi"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "shoelace",
+    "name": "Shoelace",
+    "url": "https://shoelace.style",
+    "npm": "@shoelace-style/shoelace",
+    "fw": [
+      "wc"
+    ],
+    "kinds": [
+      "design-system"
+    ],
+    "price": "free",
+    "desc": "Framework bağımsız web component kütüphanesi; her projeye drop-in girer.",
+    "tags": [
+      "framework bağımsız",
+      "prototip"
+    ],
+    "popular": true,
+    "license": "MIT"
+  },
+  {
+    "slug": "web-awesome",
+    "name": "Web Awesome",
+    "url": "https://webawesome.com",
+    "fw": [
+      "wc"
+    ],
+    "kinds": [
+      "design-system"
+    ],
+    "price": "free",
+    "desc": "Shoelace'ın devamı; ücretsiz web component seti, framework bağımsız.",
+    "tags": [
+      "framework bağımsız",
+      "kurumsal"
+    ],
+    "license": "MIT",
+    "licenseSource": "https://github.com/shoelace-style/webawesome"
+  },
+  {
+    "slug": "spectrum-web-components",
+    "name": "Spectrum Web Components",
+    "url": "https://opensource.adobe.com/spectrum-web-components",
+    "fw": [
+      "wc"
+    ],
+    "kinds": [
+      "design-system"
+    ],
+    "price": "free",
+    "desc": "Adobe Spectrum'un web component sürümü; erişilebilirlik ve tema desteği güçlü.",
+    "tags": [
+      "erişilebilirlik",
+      "kurumsal"
+    ],
+    "license": "Apache-2.0",
+    "licenseSource": "https://github.com/adobe/spectrum-web-components"
+  },
+  {
+    "slug": "vaadin",
+    "name": "Vaadin",
+    "url": "https://vaadin.com",
+    "fw": [
+      "wc"
+    ],
+    "kinds": [
+      "design-system"
+    ],
+    "price": "free",
+    "desc": "Java backend ile uyumlu kurumsal web component'ler; iş uygulamalarında yaygın.",
+    "tags": [
+      "kurumsal",
+      "admin"
+    ],
+    "license": "Apache-2.0",
+    "licenseSource": "https://github.com/vaadin/web-components"
+  },
+  {
+    "slug": "ionic",
+    "name": "Ionic",
+    "url": "https://ionicframework.com",
+    "npm": "@ionic/react",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "design-system",
+      "mobile"
+    ],
+    "price": "free",
+    "desc": "Web teknolojileriyle iOS/Android arayüzü; native hissi veren mobil bileşenler.",
+    "tags": [
+      "mobil",
+      "hibrit"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "framework7",
+    "name": "Framework7",
+    "url": "https://framework7.io",
+    "npm": "framework7-react",
+    "fw": [
+      "vanilla",
+      "react",
+      "vue"
+    ],
+    "kinds": [
+      "design-system",
+      "mobile"
+    ],
+    "price": "free",
+    "desc": "iOS/Android native görünümünü birebir taklit eden hafif mobil framework.",
+    "tags": [
+      "mobil",
+      "hibrit"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "onsen-ui",
+    "name": "Onsen UI",
+    "url": "https://onsen.io",
+    "npm": "onsenui",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "design-system",
+      "mobile"
+    ],
+    "price": "free",
+    "desc": "Kökü eski ama sağlam hibrit mobil UI kiti; Cordova/Capacitor ile uyumlu.",
+    "tags": [
+      "mobil",
+      "hibrit"
+    ],
+    "license": "Apache-2.0"
+  },
+  {
+    "slug": "nativebase",
+    "name": "NativeBase",
+    "url": "https://nativebase.io",
+    "npm": "native-base",
+    "fw": [
+      "native"
+    ],
+    "kinds": [
+      "design-system",
+      "mobile"
+    ],
+    "price": "free",
+    "desc": "React Native için erişilebilir kit; geliştirme durduruldu, yeni projede dikkatli ol.",
+    "tags": [
+      "mobil",
+      "legacy"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "gluestack",
+    "name": "gluestack-ui",
+    "url": "https://gluestack.io",
+    "npm": "@gluestack-ui/themed",
+    "fw": [
+      "react",
+      "native"
+    ],
+    "kinds": [
+      "design-system",
+      "mobile"
+    ],
+    "price": "free",
+    "desc": "React Native + web için kopyala-yapıştır bileşenler; NativeBase'in halefi.",
+    "tags": [
+      "mobil",
+      "prototip"
+    ],
+    "license": "ISC"
+  },
+  {
+    "slug": "tamagui",
+    "name": "Tamagui",
+    "url": "https://tamagui.dev",
+    "npm": "tamagui",
+    "fw": [
+      "react",
+      "native"
+    ],
+    "kinds": [
+      "design-system",
+      "mobile"
+    ],
+    "price": "free",
+    "desc": "React Native ve web'de aynı kodu çalıştıran, derleme zamanı optimize UI sistemi.",
+    "tags": [
+      "mobil",
+      "performans"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "react-native-paper",
+    "name": "React Native Paper",
+    "url": "https://callstack.github.io/react-native-paper",
+    "npm": "react-native-paper",
+    "fw": [
+      "native"
+    ],
+    "kinds": [
+      "design-system",
+      "mobile"
+    ],
+    "price": "free",
+    "desc": "React Native için Material Design; tema ve erişilebilirlik kutudan çıkar.",
+    "tags": [
+      "mobil",
+      "material"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "react-native-elements",
+    "name": "React Native Elements",
+    "url": "https://reactnativeelements.com",
+    "npm": "@rneui/themed",
+    "fw": [
+      "native"
+    ],
+    "kinds": [
+      "design-system",
+      "mobile"
+    ],
+    "price": "free",
+    "desc": "React Native için sade, temalanabilir bileşen seti.",
+    "tags": [
+      "mobil"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "vuetify",
+    "name": "Vuetify",
+    "url": "https://vuetifyjs.com",
+    "npm": "vuetify",
+    "fw": [
+      "vue"
+    ],
+    "kinds": [
+      "design-system"
+    ],
+    "price": "free",
+    "desc": "Vue için en olgun Material Design kiti; 80+ bileşen ve güçlü grid.",
+    "tags": [
+      "panel",
+      "admin",
+      "material"
+    ],
+    "popular": true,
+    "license": "MIT"
+  },
+  {
+    "slug": "quasar",
+    "name": "Quasar",
+    "url": "https://quasar.dev",
+    "npm": "quasar",
+    "fw": [
+      "vue"
+    ],
+    "kinds": [
+      "design-system"
+    ],
+    "price": "free",
+    "desc": "Tek kod tabanıyla web, mobil ve masaüstü; Vue ekosisteminin en kapsamlısı.",
+    "tags": [
+      "mobil",
+      "panel",
+      "çoklu platform"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "element-plus",
+    "name": "Element Plus",
+    "url": "https://element-plus.org",
+    "npm": "element-plus",
+    "fw": [
+      "vue"
+    ],
+    "kinds": [
+      "design-system"
+    ],
+    "price": "free",
+    "desc": "Vue 3 için kurumsal admin bileşenleri; Çin ekosisteminde çok yaygın.",
+    "tags": [
+      "admin",
+      "form"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "naive-ui",
+    "name": "Naive UI",
+    "url": "https://www.naiveui.com",
+    "npm": "naive-ui",
+    "fw": [
+      "vue"
+    ],
+    "kinds": [
+      "design-system"
+    ],
+    "price": "free",
+    "desc": "Vue 3 için TypeScript dostu, tamamen temalanabilir bileşen kiti.",
+    "tags": [
+      "admin",
+      "panel"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "nuxt-ui",
+    "name": "Nuxt UI",
+    "url": "https://ui.nuxt.com",
+    "npm": "@nuxt/ui",
+    "fw": [
+      "vue"
+    ],
+    "kinds": [
+      "design-system"
+    ],
+    "price": "free",
+    "desc": "Nuxt ile entegre Tailwind bileşenleri; uygulama ve içerik sayfaları için hazır.",
+    "tags": [
+      "saas",
+      "landing",
+      "panel"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "skeleton",
+    "name": "Skeleton",
+    "url": "https://www.skeleton.dev",
+    "npm": "@skeletonlabs/skeleton",
+    "fw": [
+      "svelte"
+    ],
+    "kinds": [
+      "design-system"
+    ],
+    "price": "free",
+    "desc": "Svelte + Tailwind için temalı bileşenler ve iskelet ekranlar.",
+    "tags": [
+      "panel",
+      "saas"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "vant",
+    "name": "Vant",
+    "url": "https://vant-ui.github.io/vant",
+    "npm": "vant",
+    "fw": [
+      "vue"
+    ],
+    "kinds": [
+      "design-system",
+      "mobile"
+    ],
+    "price": "free",
+    "desc": "Vue için mobil odaklı bileşenler; e-ticaret ve küçük ekran akışları.",
+    "tags": [
+      "mobil",
+      "e-ticaret"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "varlet",
+    "name": "Varlet",
+    "url": "https://varletjs.org",
+    "npm": "@varlet/ui",
+    "fw": [
+      "vue"
+    ],
+    "kinds": [
+      "design-system",
+      "mobile"
+    ],
+    "price": "free",
+    "desc": "Vue 3 için Material mobil kiti; hafif ve hızlı.",
+    "tags": [
+      "mobil",
+      "material"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "ant-design-mobile",
+    "name": "Ant Design Mobile",
+    "url": "https://mobile.ant.design",
+    "npm": "antd-mobile",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "design-system",
+      "mobile"
+    ],
+    "price": "free",
+    "desc": "Ant Design'ın mobil sürümü; küçük ekran formları ve listeleri için.",
+    "tags": [
+      "mobil",
+      "admin"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "nutui",
+    "name": "NutUI",
+    "url": "https://nutui.jd.com",
+    "npm": "@nutui/nutui-react",
+    "fw": [
+      "react",
+      "vue"
+    ],
+    "kinds": [
+      "design-system",
+      "mobile"
+    ],
+    "price": "free",
+    "desc": "JD.com'un mobil UI kiti; e-ticaret akışlarına göre şekillenmiş bileşenler.",
+    "tags": [
+      "mobil",
+      "e-ticaret"
+    ],
+    "license": "MIT"
+  }
+]

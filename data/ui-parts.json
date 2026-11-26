@@ -1,0 +1,773 @@
+[
+  {
+    "slug": "recharts",
+    "name": "Recharts",
+    "url": "https://recharts.org",
+    "npm": "recharts",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "chart"
+    ],
+    "price": "free",
+    "desc": "React için deklaratif, SVG tabanlı grafikler; dashboard'ların güvenli tercihi.",
+    "tags": [
+      "panel",
+      "grafik"
+    ],
+    "popular": true,
+    "license": "MIT"
+  },
+  {
+    "slug": "tremor",
+    "name": "Tremor",
+    "url": "https://tremor.so",
+    "npm": "@tremor/react",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "chart",
+      "design-system"
+    ],
+    "price": "free",
+    "desc": "Dashboard'a hazır grafikler ve KPI kartları; Tailwind ile uyumlu.",
+    "tags": [
+      "panel",
+      "saas",
+      "grafik"
+    ],
+    "license": "Apache-2.0",
+    "licenseSource": "npm: Apache 2.0"
+  },
+  {
+    "slug": "nivo",
+    "name": "Nivo",
+    "url": "https://nivo.rocks",
+    "fw": [
+      "react"
+    ],
+    "npm": "@nivo/core",
+    "kinds": [
+      "chart"
+    ],
+    "price": "free",
+    "desc": "D3 tabanlı zengin grafik seti; sunucu tarafı render ve animasyon desteği.",
+    "tags": [
+      "grafik",
+      "veri"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "visx",
+    "name": "visx",
+    "url": "https://airbnb.io/visx",
+    "npm": "@visx/visx",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "chart"
+    ],
+    "price": "free",
+    "desc": "Airbnb'nin düşük seviyeli görselleştirme primitifleri; tam kontrol isteyenler için.",
+    "tags": [
+      "grafik",
+      "veri"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "chart-js",
+    "name": "Chart.js",
+    "url": "https://www.chartjs.org",
+    "npm": "chart.js",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "chart"
+    ],
+    "price": "free",
+    "desc": "Küçük boyutlu, canvas tabanlı klasik grafik kütüphanesi; hızlı ve basit.",
+    "tags": [
+      "grafik",
+      "hafif"
+    ],
+    "popular": true,
+    "license": "MIT"
+  },
+  {
+    "slug": "apexcharts",
+    "name": "ApexCharts",
+    "url": "https://apexcharts.com",
+    "npm": "apexcharts",
+    "fw": [
+      "vanilla",
+      "react",
+      "vue"
+    ],
+    "kinds": [
+      "chart"
+    ],
+    "price": "free",
+    "desc": "Etkileşimli grafikler; zoom, tooltip ve tema desteği güçlü.",
+    "tags": [
+      "grafik",
+      "panel"
+    ],
+    "license": "Custom (dual license, key required)",
+    "licenseSource": "https://github.com/apexcharts/apexcharts.js/blob/master/LICENSE.md",
+    "licenseStatus": "custom"
+  },
+  {
+    "slug": "echarts",
+    "name": "ECharts",
+    "url": "https://echarts.apache.org",
+    "npm": "echarts",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "chart"
+    ],
+    "price": "free",
+    "desc": "Baidu'nun büyük veri görselleştirme motoru; harita ve 3D dahil çok güçlü.",
+    "tags": [
+      "grafik",
+      "veri",
+      "harita"
+    ],
+    "popular": true,
+    "license": "Apache-2.0"
+  },
+  {
+    "slug": "d3",
+    "name": "D3.js",
+    "url": "https://d3js.org",
+    "npm": "d3",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "chart"
+    ],
+    "price": "free",
+    "desc": "Veri görselleştirmenin temel katmanı; her şeyi elle kurarsın ama sınır yok.",
+    "tags": [
+      "grafik",
+      "veri",
+      "ileri seviye"
+    ],
+    "license": "ISC"
+  },
+  {
+    "slug": "mui-x-charts",
+    "name": "MUI X Charts",
+    "url": "https://mui.com/x/react-charts",
+    "npm": "@mui/x-charts",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "chart"
+    ],
+    "price": "free",
+    "desc": "MUI ekosistemine oturan grafikler; basit sürüm ücretsiz, ileri özellikler pro.",
+    "tags": [
+      "grafik",
+      "mui"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "lucide",
+    "name": "Lucide",
+    "url": "https://lucide.dev",
+    "npm": "lucide-react",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "icon"
+    ],
+    "price": "free",
+    "desc": "Tutarlı, açık kaynak ikon seti; shadcn'in varsayılanı ve en pratik seçim.",
+    "tags": [
+      "ikon",
+      "tasarım sistemi"
+    ],
+    "popular": true,
+    "license": "ISC"
+  },
+  {
+    "slug": "heroicons",
+    "name": "Heroicons",
+    "url": "https://heroicons.com",
+    "npm": "@heroicons/react",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "icon"
+    ],
+    "price": "free",
+    "desc": "Tailwind ekibinin ikon seti; outline/solid/mini varyantlarıyla temiz.",
+    "tags": [
+      "ikon",
+      "tailwind"
+    ],
+    "popular": true,
+    "license": "MIT"
+  },
+  {
+    "slug": "phosphor-icons",
+    "name": "Phosphor Icons",
+    "url": "https://phosphoricons.com",
+    "npm": "@phosphor-icons/react",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "icon"
+    ],
+    "price": "free",
+    "desc": "9000+ ikon ve 6 ağırlık seçeneği; geniş ve esnek bir set.",
+    "tags": [
+      "ikon",
+      "esnek"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "tabler-icons",
+    "name": "Tabler Icons",
+    "url": "https://tabler.io/icons",
+    "npm": "@tabler/icons-react",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "icon"
+    ],
+    "price": "free",
+    "desc": "5000+ ince çizgi ikon; dashboard arayüzlerinde çok iyi durur.",
+    "tags": [
+      "ikon",
+      "panel"
+    ],
+    "popular": true,
+    "license": "MIT"
+  },
+  {
+    "slug": "iconify",
+    "name": "Iconify",
+    "url": "https://iconify.design",
+    "npm": "@iconify/react",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "icon"
+    ],
+    "price": "free",
+    "desc": "100+ seti tek API'de birleştirir; ikon adıyla anında kullanım.",
+    "tags": [
+      "ikon",
+      "tek api"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "react-icons",
+    "name": "react-icons",
+    "url": "https://react-icons.github.io/react-icons",
+    "npm": "react-icons",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "icon"
+    ],
+    "price": "free",
+    "desc": "Popüler ikon setlerinin React paketleri; import edip kullan, en pratik yol.",
+    "tags": [
+      "ikon",
+      "hızlı"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "simple-icons",
+    "name": "Simple Icons",
+    "url": "https://simpleicons.org",
+    "npm": "simple-icons",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "icon"
+    ],
+    "price": "free",
+    "desc": "Marka logoları (GitHub, Discord, X...) için ücretsiz SVG seti.",
+    "tags": [
+      "ikon",
+      "marka"
+    ],
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "font-awesome",
+    "name": "Font Awesome",
+    "url": "https://fontawesome.com",
+    "npm": "@fortawesome/fontawesome-svg-core",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "icon"
+    ],
+    "price": "free",
+    "desc": "En bilinen ikon ailesi; ücretsiz çekirdek set çoğu arayüz için yeterli.",
+    "tags": [
+      "ikon",
+      "klasik"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "remix-icon",
+    "name": "Remix Icon",
+    "url": "https://remixicon.com",
+    "npm": "remixicon",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "icon"
+    ],
+    "price": "free",
+    "desc": "Dengeli ve nötr ikon seti; line ve fill varyantları birlikte gelir.",
+    "tags": [
+      "ikon"
+    ],
+    "license": "Apache-2.0"
+  },
+  {
+    "slug": "bootstrap-icons",
+    "name": "Bootstrap Icons",
+    "url": "https://icons.getbootstrap.com",
+    "npm": "bootstrap-icons",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "icon"
+    ],
+    "price": "free",
+    "desc": "Bootstrap ile uyumlu 2000+ ikon; SVG sprite veya font olarak kullanılır.",
+    "tags": [
+      "ikon",
+      "bootstrap"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "material-symbols",
+    "name": "Material Symbols",
+    "url": "https://fonts.google.com/icons",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "icon"
+    ],
+    "price": "free",
+    "desc": "Google'ın değişken font tabanlı ikon seti; boyut ve ağırlık CSS ile ayarlanır.",
+    "tags": [
+      "ikon",
+      "material"
+    ],
+    "license": "Apache-2.0",
+    "licenseSource": "https://github.com/google/material-design-icons"
+  },
+  {
+    "slug": "motion",
+    "name": "Motion",
+    "url": "https://motion.dev",
+    "npm": "motion",
+    "fw": [
+      "react",
+      "vue",
+      "vanilla"
+    ],
+    "kinds": [
+      "animation"
+    ],
+    "price": "free",
+    "desc": "Framer Motion'ın yeni adı; React için en pratik animasyon kütüphanesi.",
+    "tags": [
+      "animasyon",
+      "mikro etkileşim"
+    ],
+    "popular": true,
+    "license": "MIT"
+  },
+  {
+    "slug": "gsap",
+    "name": "GSAP",
+    "url": "https://gsap.com",
+    "npm": "gsap",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "animation"
+    ],
+    "price": "free",
+    "desc": "Profesyonel zaman çizelgesi animasyonları; scroll ve SVG için endüstri standardı.",
+    "tags": [
+      "animasyon",
+      "scroll"
+    ],
+    "popular": true,
+    "license": "Custom (GSAP standard no-charge license)",
+    "licenseSource": "https://gsap.com/standard-license",
+    "licenseStatus": "custom"
+  },
+  {
+    "slug": "animejs",
+    "name": "Anime.js",
+    "url": "https://animejs.com",
+    "npm": "animejs",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "animation"
+    ],
+    "price": "free",
+    "desc": "Hafif, sade API'li animasyon motoru; küçük projelerde GSAP alternatifi.",
+    "tags": [
+      "animasyon",
+      "hafif"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "auto-animate",
+    "name": "AutoAnimate",
+    "url": "https://auto-animate.formkit.com",
+    "npm": "@formkit/auto-animate",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "animation"
+    ],
+    "price": "free",
+    "desc": "Tek satırla liste ve DOM geçişlerini canlandırır; neredeyse sıfır maliyet.",
+    "tags": [
+      "animasyon",
+      "kolay"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "react-spring",
+    "name": "React Spring",
+    "url": "https://react-spring.dev",
+    "npm": "@react-spring/web",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "animation"
+    ],
+    "price": "free",
+    "desc": "Fizik tabanlı yay animasyonları; doğal hissiyat veren geçişler.",
+    "tags": [
+      "animasyon",
+      "react"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "lottie",
+    "name": "Lottie",
+    "url": "https://lottiefiles.com",
+    "npm": "lottie-react",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "animation"
+    ],
+    "price": "free",
+    "desc": "After Effects animasyonlarını JSON olarak oynatır; illüstrasyonlu hareket.",
+    "tags": [
+      "animasyon",
+      "illüstrasyon"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "rive",
+    "name": "Rive",
+    "url": "https://rive.app",
+    "npm": "@rive-app/react-canvas",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "animation"
+    ],
+    "price": "free",
+    "desc": "Etkileşimli, durum makinesi destekli vektör animasyonlar; interaktif karakterler.",
+    "tags": [
+      "animasyon",
+      "etkileşim"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "threejs",
+    "name": "Three.js",
+    "url": "https://threejs.org",
+    "npm": "three",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "animation"
+    ],
+    "price": "free",
+    "desc": "WebGL'in standardı; 3D sahneler, ürün gösterimleri ve shader işleri.",
+    "tags": [
+      "3d",
+      "webgl"
+    ],
+    "popular": true,
+    "license": "MIT"
+  },
+  {
+    "slug": "react-three-fiber",
+    "name": "react-three-fiber",
+    "url": "https://r3f.docs.pmnd.rs",
+    "npm": "@react-three/fiber",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "animation"
+    ],
+    "price": "free",
+    "desc": "Three.js'i React bileşenleri gibi yaz; 3D sahneleri kompoz edilebilir hale getirir.",
+    "tags": [
+      "3d",
+      "react"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "tsparticles",
+    "name": "tsParticles",
+    "url": "https://particles.js.org",
+    "npm": "@tsparticles/react",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "animation"
+    ],
+    "price": "free",
+    "desc": "Konfigürasyonla çalışan parçacık efektleri; hero arka planları için.",
+    "tags": [
+      "3d",
+      "arka plan"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "atropos",
+    "name": "Atropos",
+    "url": "https://atroposjs.com",
+    "npm": "atropos",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "animation"
+    ],
+    "price": "free",
+    "desc": "3D tilt ve paralaks kart efektleri; ürün vitrinlerinde dikkat çeker.",
+    "tags": [
+      "3d",
+      "kart"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "tanstack-table",
+    "name": "TanStack Table",
+    "url": "https://tanstack.com/table",
+    "npm": "@tanstack/react-table",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "table",
+      "headless"
+    ],
+    "price": "free",
+    "desc": "Headless tablo mantığı: sıralama, filtre, gruplama hazır; görünüm senin.",
+    "tags": [
+      "tablo",
+      "headless"
+    ],
+    "popular": true,
+    "license": "MIT"
+  },
+  {
+    "slug": "ag-grid",
+    "name": "AG Grid",
+    "url": "https://www.ag-grid.com",
+    "npm": "ag-grid-react",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "table"
+    ],
+    "price": "free",
+    "desc": "Endüstri standardı veri grid'i; ücretsiz community sürümü çoğu panel için yeterli.",
+    "tags": [
+      "tablo",
+      "veri yoğun",
+      "kurumsal"
+    ],
+    "popular": true,
+    "license": "MIT"
+  },
+  {
+    "slug": "glide-data-grid",
+    "name": "Glide Data Grid",
+    "url": "https://grid.glideapps.com",
+    "npm": "@glideapps/glide-data-grid",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "table"
+    ],
+    "price": "free",
+    "desc": "Canvas tabanlı, milyon satırda akıcı kalan React veri grid'i.",
+    "tags": [
+      "tablo",
+      "performans"
+    ],
+    "license": "MIT",
+    "licenseSource": "https://github.com/glideapps/glide-data-grid"
+  },
+  {
+    "slug": "react-data-grid",
+    "name": "react-data-grid",
+    "url": "https://github.com/adazzle/react-data-grid",
+    "npm": "react-data-grid",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "table"
+    ],
+    "price": "free",
+    "desc": "Excel benzeri, hafif ve hızlı React grid; düzenleme ve sanallaştırma dahil.",
+    "tags": [
+      "tablo",
+      "excel"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "mui-x-data-grid",
+    "name": "MUI X Data Grid",
+    "url": "https://mui.com/x/react-data-grid",
+    "npm": "@mui/x-data-grid",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "table"
+    ],
+    "price": "free",
+    "desc": "MUI görünümünde güçlü grid; ücretsiz sürüm çoğu panel için yeterli.",
+    "tags": [
+      "tablo",
+      "mui",
+      "panel"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "gantt-task-react",
+    "name": "gantt-task-react",
+    "url": "https://github.com/MaTeMaTuK/gantt-task-react",
+    "npm": "gantt-task-react",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "chart"
+    ],
+    "price": "free",
+    "desc": "React için Gantt/zaman çizelgesi: görev çubukları, bağımlılık okları, sürükle-bırak.",
+    "tags": [
+      "gantt",
+      "zaman çizelgesi"
+    ],
+    "popular": false,
+    "license": "MIT"
+  },
+  {
+    "slug": "frappe-gantt",
+    "name": "Frappe Gantt",
+    "url": "https://frappe.io/gantt",
+    "npm": "frappe-gantt",
+    "fw": [
+      "any"
+    ],
+    "kinds": [
+      "chart"
+    ],
+    "price": "free",
+    "desc": "Framework bağımsız Gantt şeması; React/Vue/Svelte içine gömülebilir.",
+    "tags": [
+      "gantt",
+      "zaman çizelgesi"
+    ],
+    "popular": false,
+    "license": "MIT"
+  },
+  {
+    "slug": "tanstack-solid-table",
+    "name": "TanStack Solid Table",
+    "url": "https://tanstack.com/table",
+    "npm": "@tanstack/solid-table",
+    "fw": [
+      "solid"
+    ],
+    "kinds": [
+      "table"
+    ],
+    "price": "free",
+    "desc": "SolidJS için headless tablo: sıralama, filtreleme, gruplama; görünüm sende.",
+    "tags": [
+      "tablo",
+      "headless"
+    ],
+    "popular": false,
+    "license": "MIT"
+  }
+]

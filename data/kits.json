@@ -1,0 +1,614 @@
+[
+  {
+    "slug": "daisyui",
+    "name": "daisyUI",
+    "url": "https://daisyui.com",
+    "npm": "daisyui",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "tailwind-kit"
+    ],
+    "price": "free",
+    "desc": "Tailwind'e 60+ semantik sınıf ekler; HTML yazar gibi bileşen kullanırsın.",
+    "tags": [
+      "prototip",
+      "hızlı",
+      "admin"
+    ],
+    "popular": true,
+    "license": "MIT"
+  },
+  {
+    "slug": "flowbite",
+    "name": "Flowbite",
+    "url": "https://flowbite.com",
+    "npm": "flowbite",
+    "fw": [
+      "vanilla",
+      "react",
+      "vue"
+    ],
+    "kinds": [
+      "tailwind-kit"
+    ],
+    "price": "free",
+    "desc": "Tailwind bileşenleri + Figma kiti; ücretsiz bileşen seti ve React/Vue sürümleri.",
+    "tags": [
+      "prototip",
+      "landing",
+      "form"
+    ],
+    "popular": true,
+    "license": "MIT"
+  },
+  {
+    "slug": "preline",
+    "name": "Preline UI",
+    "url": "https://preline.co",
+    "npm": "preline",
+    "fw": [
+      "vanilla",
+      "react",
+      "vue"
+    ],
+    "kinds": [
+      "tailwind-kit"
+    ],
+    "price": "free",
+    "desc": "Kurumsal görünümlü Tailwind bileşenleri ve hazır sayfa örnekleri.",
+    "tags": [
+      "kurumsal",
+      "landing",
+      "admin"
+    ],
+    "license": "MIT",
+    "licenseSource": "https://github.com/htmlstreamofficial/preline/blob/master/LICENSE"
+  },
+  {
+    "slug": "aceternity-ui",
+    "name": "Aceternity UI",
+    "url": "https://ui.aceternity.com",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "tailwind-kit"
+    ],
+    "price": "free",
+    "desc": "Hareketli, göz alıcı landing bileşenleri; kopyala-yapıştır ve shadcn uyumlu.",
+    "tags": [
+      "landing",
+      "animasyon",
+      "saas"
+    ],
+    "popular": true,
+    "license": "Custom (bileşenler ücretsiz, şablonlar ücretli)",
+    "licenseSource": "https://ui.aceternity.com",
+    "licenseStatus": "custom"
+  },
+  {
+    "slug": "magic-ui",
+    "name": "Magic UI",
+    "url": "https://magicui.design",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "tailwind-kit"
+    ],
+    "price": "free",
+    "desc": "Animasyonlu, shadcn uyumlu landing parçaları ve metin efektleri.",
+    "tags": [
+      "landing",
+      "animasyon"
+    ],
+    "popular": true,
+    "license": "MIT",
+    "licenseSource": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "slug": "cult-ui",
+    "name": "Cult UI",
+    "url": "https://www.cult-ui.com",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "tailwind-kit"
+    ],
+    "price": "free",
+    "desc": "Deneysel ve şık shadcn bileşenleri; standart dışı görünüm arayanlar için.",
+    "tags": [
+      "landing",
+      "deneysel"
+    ],
+    "license": "MIT",
+    "licenseSource": "https://github.com/nolly-studio/cult-ui"
+  },
+  {
+    "slug": "origin-ui",
+    "name": "Origin UI",
+    "url": "https://originui.com",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "tailwind-kit"
+    ],
+    "price": "free",
+    "desc": "shadcn tabanlı geniş, sade bileşen koleksiyonu; form ve giriş ekranları güçlü.",
+    "tags": [
+      "form",
+      "panel",
+      "prototip"
+    ],
+    "license": "MIT",
+    "licenseSource": "https://github.com/origin-space/originui"
+  },
+  {
+    "slug": "kokonut-ui",
+    "name": "Kokonut UI",
+    "url": "https://kokonutui.com",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "tailwind-kit"
+    ],
+    "price": "free",
+    "desc": "Modern, minimal shadcn bileşenleri; temiz SaaS arayüzleri için.",
+    "tags": [
+      "saas",
+      "landing"
+    ],
+    "license": "MIT",
+    "licenseSource": "https://github.com/kokonut-labs/kokonutui"
+  },
+  {
+    "slug": "react-bits",
+    "name": "React Bits",
+    "url": "https://reactbits.dev",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "tailwind-kit",
+      "animation"
+    ],
+    "price": "free",
+    "desc": "Animasyonlu metin, arka plan ve bileşen tarifleri; kopyala-yapıştır.",
+    "tags": [
+      "animasyon",
+      "landing"
+    ],
+    "license": "MIT",
+    "licenseSource": "https://github.com/DavidHDev/react-bits"
+  },
+  {
+    "slug": "animata",
+    "name": "Animata",
+    "url": "https://animata.design",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "tailwind-kit",
+      "animation"
+    ],
+    "price": "free",
+    "desc": "Tailwind + Framer Motion animasyon bileşenleri; mikro etkileşimler için.",
+    "tags": [
+      "animasyon",
+      "landing"
+    ],
+    "license": "MIT",
+    "licenseSource": "https://github.com/codse/animata"
+  },
+  {
+    "slug": "hexta-ui",
+    "name": "HextaUI",
+    "url": "https://hextaui.com",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "tailwind-kit"
+    ],
+    "price": "free",
+    "desc": "shadcn uyumlu, modern ve hafif bileşen koleksiyonu.",
+    "tags": [
+      "landing",
+      "prototip"
+    ],
+    "license": "MIT",
+    "licenseSource": "https://github.com/preetsuthar17/HextaUI"
+  },
+  {
+    "slug": "eldora-ui",
+    "name": "Eldora UI",
+    "url": "https://www.eldoraui.site",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "tailwind-kit"
+    ],
+    "price": "free",
+    "desc": "Animasyonlu, shadcn tabanlı bileşenler; landing ve pazarlama sayfaları.",
+    "tags": [
+      "landing",
+      "animasyon"
+    ],
+    "license": "MIT",
+    "licenseSource": "https://github.com/eldoraui/eldoraui"
+  },
+  {
+    "slug": "float-ui",
+    "name": "Float UI",
+    "url": "https://floatui.com",
+    "fw": [
+      "react",
+      "vanilla"
+    ],
+    "kinds": [
+      "tailwind-kit"
+    ],
+    "price": "free",
+    "desc": "Tailwind + React/HTML landing bölümleri; hızlı sayfa kurmak için.",
+    "tags": [
+      "landing",
+      "prototip"
+    ],
+    "license": "MIT",
+    "licenseSource": "https://github.com/MarsX-dev/floatui"
+  },
+  {
+    "slug": "sailboat-ui",
+    "name": "Sailboat UI",
+    "url": "https://sailboatui.com",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "tailwind-kit"
+    ],
+    "price": "free",
+    "desc": "Sade Tailwind bileşenleri; bağımlılıksız HTML parçaları.",
+    "tags": [
+      "landing",
+      "hafif"
+    ],
+    "license": "MIT",
+    "licenseSource": "https://github.com/sailboatui/sailboatui"
+  },
+  {
+    "slug": "hyperui",
+    "name": "HyperUI",
+    "url": "https://www.hyperui.dev",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "tailwind-kit"
+    ],
+    "price": "free",
+    "desc": "Ücretsiz Tailwind bileşenleri; framework'süz HTML olarak kopyalanır.",
+    "tags": [
+      "landing",
+      "e-ticaret"
+    ],
+    "popular": true,
+    "license": "MIT",
+    "licenseSource": "https://github.com/markmead/hyperui"
+  },
+  {
+    "slug": "meraki-ui",
+    "name": "Meraki UI",
+    "url": "https://merakiui.com",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "tailwind-kit"
+    ],
+    "price": "free",
+    "desc": "Tailwind + RTL destekli bileşenler; pazarlama ve blog sayfaları.",
+    "tags": [
+      "landing",
+      "rtl"
+    ],
+    "license": "MIT",
+    "licenseSource": "https://github.com/merakiui/merakiui"
+  },
+  {
+    "slug": "tailwindcomponents",
+    "name": "Tailwind Components",
+    "url": "https://tailwindcomponents.com",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "tailwind-kit"
+    ],
+    "price": "free",
+    "desc": "Topluluk bileşen galerisi; aradığın her kalıptan örnek bulunur.",
+    "tags": [
+      "topluluk",
+      "galeri"
+    ],
+    "license": "Custom (topluluk snippet'leri, karma)",
+    "licenseSource": "https://tailwindcomponents.com",
+    "licenseStatus": "custom"
+  },
+  {
+    "slug": "flyonui",
+    "name": "FlyonUI",
+    "url": "https://flyonui.com",
+    "npm": "flyonui",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "tailwind-kit"
+    ],
+    "price": "free",
+    "desc": "Tailwind + daisyUI tarzı sınıflarla hazır bileşenler.",
+    "tags": [
+      "prototip",
+      "hafif"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "shadcnblocks",
+    "name": "shadcnblocks",
+    "url": "https://www.shadcnblocks.com",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "tailwind-kit"
+    ],
+    "price": "free",
+    "desc": "shadcn için hazır blok seti; ücretsiz bloklarla hızlı sayfa kur.",
+    "tags": [
+      "landing",
+      "saas",
+      "blok"
+    ],
+    "license": "Custom (ücretsiz + pro bloklar)",
+    "licenseSource": "https://www.shadcnblocks.com",
+    "licenseStatus": "custom"
+  },
+  {
+    "slug": "21st-dev",
+    "name": "21st.dev",
+    "url": "https://21st.dev",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "tailwind-kit"
+    ],
+    "price": "free",
+    "desc": "Topluluk shadcn bileşen pazarı; AI destekli arama ve kopyalama.",
+    "tags": [
+      "galeri",
+      "landing",
+      "topluluk"
+    ],
+    "license": "Custom (bileşen başına değişir, pro üyeler var)",
+    "licenseSource": "https://21st.dev",
+    "licenseStatus": "custom"
+  },
+  {
+    "slug": "inspira-ui",
+    "name": "Inspira UI",
+    "url": "https://inspira-ui.com",
+    "fw": [
+      "vue"
+    ],
+    "kinds": [
+      "tailwind-kit",
+      "animation"
+    ],
+    "price": "free",
+    "desc": "Vue/Nuxt için animasyonlu Tailwind bileşenleri; Aceternity'nin Vue karşılığı.",
+    "tags": [
+      "landing",
+      "animasyon",
+      "vue"
+    ],
+    "license": "MIT",
+    "licenseSource": "https://github.com/unovue/inspira-ui"
+  },
+  {
+    "slug": "konsta-ui",
+    "name": "Konsta UI",
+    "url": "https://konsta.dev",
+    "npm": "konsta",
+    "fw": [
+      "react",
+      "vue",
+      "svelte"
+    ],
+    "kinds": [
+      "tailwind-kit",
+      "mobile"
+    ],
+    "price": "free",
+    "desc": "Tailwind ile iOS/Material mobil arayüz; React/Vue/Svelte sürümleri var.",
+    "tags": [
+      "mobil",
+      "tailwind"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "tabler",
+    "name": "Tabler",
+    "url": "https://tabler.io",
+    "npm": "@tabler/core",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "admin",
+      "css-framework"
+    ],
+    "price": "free",
+    "desc": "Temiz Bootstrap tabanlı admin şablonu; hazır dashboard ve 5000+ ikon.",
+    "tags": [
+      "admin",
+      "panel",
+      "bootstrap"
+    ],
+    "popular": true,
+    "license": "MIT"
+  },
+  {
+    "slug": "coreui",
+    "name": "CoreUI",
+    "url": "https://coreui.io",
+    "npm": "@coreui/react",
+    "fw": [
+      "react",
+      "vue",
+      "angular"
+    ],
+    "kinds": [
+      "admin",
+      "design-system"
+    ],
+    "price": "free",
+    "desc": "Bootstrap tabanlı admin panel kiti; ücretsiz sürüm + pro şablonlar.",
+    "tags": [
+      "admin",
+      "panel"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "shadcn-admin",
+    "name": "shadcn-admin",
+    "url": "https://github.com/satnaing/shadcn-admin",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "admin"
+    ],
+    "price": "free",
+    "desc": "shadcn/ui ile kurulmuş açık kaynak admin panel iskeleti; hızlı başlangıç.",
+    "tags": [
+      "admin",
+      "panel",
+      "iskelet"
+    ],
+    "license": "MIT",
+    "licenseSource": "https://github.com/satnaing/shadcn-admin"
+  },
+  {
+    "slug": "horizon-ui",
+    "name": "Horizon UI",
+    "url": "https://horizon-ui.com",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "admin"
+    ],
+    "price": "free",
+    "desc": "Chakra/Tailwind tabanlı modern dashboard şablonları; ücretsiz sürüm mevcut.",
+    "tags": [
+      "admin",
+      "panel",
+      "saas"
+    ],
+    "license": "MIT",
+    "licenseSource": "https://github.com/horizon-ui/horizon-ui-chakra"
+  },
+  {
+    "slug": "assistant-ui",
+    "name": "assistant-ui",
+    "url": "https://www.assistant-ui.com",
+    "npm": "@assistant-ui/react",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "ai"
+    ],
+    "price": "free",
+    "desc": "AI chat arayüzü için hazır primitifler; streaming ve mesaj listesi kutudan çıkar.",
+    "tags": [
+      "ai",
+      "chat",
+      "saas"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "ai-elements",
+    "name": "AI Elements",
+    "url": "https://ai-sdk.dev/elements",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "ai",
+      "tailwind-kit"
+    ],
+    "price": "free",
+    "desc": "Vercel AI SDK için shadcn tabanlı sohbet, mesaj ve araç bileşenleri.",
+    "tags": [
+      "ai",
+      "chat",
+      "landing"
+    ],
+    "license": "MIT",
+    "licenseSource": "https://github.com/vercel/ai-elements"
+  },
+  {
+    "slug": "copilotkit",
+    "name": "CopilotKit",
+    "url": "https://www.copilotkit.ai",
+    "npm": "@copilotkit/react-core",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "ai"
+    ],
+    "price": "free",
+    "desc": "Uygulamaya gömülü AI asistan ve copilot arayüzü; araç çağırma desteği.",
+    "tags": [
+      "ai",
+      "asistan",
+      "saas"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "prompt-kit",
+    "name": "prompt-kit",
+    "url": "https://www.prompt-kit.com",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "ai",
+      "tailwind-kit"
+    ],
+    "price": "free",
+    "desc": "AI ürünleri için shadcn uyumlu prompt, sohbet ve mesaj bileşenleri.",
+    "tags": [
+      "ai",
+      "chat"
+    ],
+    "license": "MIT",
+    "licenseSource": "https://github.com/ibelick/prompt-kit"
+  }
+]

@@ -1,0 +1,1665 @@
+[
+  {
+    "slug": "feather-icons",
+    "name": "Feather Icons",
+    "url": "https://feathericons.com",
+    "npm": "feather-icons",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "icon"
+    ],
+    "price": "free",
+    "desc": "24px ızgara üzerinde ince çizgi ikonlar; sade ve tutarlı bir set.",
+    "tags": [
+      "ikon",
+      "minimal"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "ionicons",
+    "name": "Ionicons",
+    "url": "https://ionic.io/ionicons",
+    "npm": "ionicons",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "icon"
+    ],
+    "price": "free",
+    "desc": "Ionic'in ikon seti; outline, sharp ve filled varyantlarıyla mobil uyumlu.",
+    "tags": [
+      "ikon",
+      "mobil"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "eva-icons",
+    "name": "Eva Icons",
+    "url": "https://akveo.github.io/eva-icons",
+    "npm": "eva-icons",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "icon"
+    ],
+    "price": "free",
+    "desc": "Akveo'nun 480+ ikonluk seti; outline ve filled seçenekleri.",
+    "tags": [
+      "ikon"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "boxicons",
+    "name": "Boxicons",
+    "url": "https://boxicons.com",
+    "npm": "boxicons",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "icon"
+    ],
+    "price": "free",
+    "desc": "1600+ ikon, font ve SVG olarak; logo ve marka ikonları da içerir.",
+    "tags": [
+      "ikon",
+      "marka"
+    ],
+    "license": "MIT",
+    "licenseSource": "npm: (CC-BY-4.0 OR OFL-1.1 OR MIT) — MIT seçildi"
+  },
+  {
+    "slug": "iconoir",
+    "name": "Iconoir",
+    "url": "https://iconoir.com",
+    "npm": "iconoir-react",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "icon"
+    ],
+    "price": "free",
+    "desc": "1500+ ince çizgi ikon; React/Vue/Svelte paketleri mevcut.",
+    "tags": [
+      "ikon",
+      "modern"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "radix-icons",
+    "name": "Radix Icons",
+    "url": "https://www.radix-ui.com/icons",
+    "npm": "@radix-ui/react-icons",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "icon"
+    ],
+    "price": "free",
+    "desc": "Radix UI'nin 15px ızgara ikon seti; arayüz yoğun panellerde temiz durur.",
+    "tags": [
+      "ikon",
+      "radix"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "akar-icons",
+    "name": "Akar Icons",
+    "url": "https://akaricons.com",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "icon"
+    ],
+    "price": "free",
+    "desc": "Açık kaynak, sade çizgi ikon seti; birden fazla framework paketi var.",
+    "tags": [
+      "ikon"
+    ],
+    "license": "MIT",
+    "licenseSource": "https://github.com/artcoholic/akar-icons"
+  },
+  {
+    "slug": "mingcute",
+    "name": "MingCute Icons",
+    "url": "https://www.mingcute.com",
+    "npm": "@mingcute/react",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "icon"
+    ],
+    "price": "free",
+    "desc": "3000+ yuvarlak hatlı ikon; iki renkli ve dolgulu varyantlar.",
+    "tags": [
+      "ikon"
+    ],
+    "license": "Apache-2.0"
+  },
+  {
+    "slug": "hugeicons",
+    "name": "Hugeicons",
+    "url": "https://hugeicons.com",
+    "npm": "hugeicons-react",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "icon"
+    ],
+    "price": "free",
+    "desc": "4000+ ikonlu çok stilli set; ücretsiz çekirdek paketi çoğu arayüz için yeterli.",
+    "tags": [
+      "ikon",
+      "çok stilli"
+    ],
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "iconsax",
+    "name": "Iconsax",
+    "url": "https://iconsax.io",
+    "npm": "iconsax-react",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "icon"
+    ],
+    "price": "free",
+    "desc": "Vuesax'ın ikon seti; 6 farklı stil (linear, bulk, two-tone...).",
+    "tags": [
+      "ikon",
+      "çok stilli"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "pixelarticons",
+    "name": "Pixelarticons",
+    "url": "https://pixelarticons.com",
+    "npm": "pixelarticons",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "icon"
+    ],
+    "price": "free",
+    "desc": "Piksel sanatı ikonlar; oyun ve retro arayüzler için birebir.",
+    "tags": [
+      "ikon",
+      "retro"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "octicons",
+    "name": "Octicons",
+    "url": "https://primer.style/octicons",
+    "npm": "@primer/octicons",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "icon"
+    ],
+    "price": "free",
+    "desc": "GitHub'ın ikon seti; kod ve geliştirici arayüzleri için.",
+    "tags": [
+      "ikon",
+      "github"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "codicons",
+    "name": "Codicons",
+    "url": "https://microsoft.github.io/vscode-codicons",
+    "npm": "@vscode/codicons",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "icon"
+    ],
+    "price": "free",
+    "desc": "VS Code'un ikon seti; editör ve dosya ağacı arayüzlerinde kullanılır.",
+    "tags": [
+      "ikon",
+      "editor"
+    ],
+    "license": "CC-BY-4.0"
+  },
+  {
+    "slug": "majesticons",
+    "name": "Majesticons",
+    "url": "https://www.majesticons.com",
+    "npm": "majesticons",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "icon"
+    ],
+    "price": "free",
+    "desc": "Hassas çizilmiş, iki stilli ikon seti; ücretsiz sürüm yeterli.",
+    "tags": [
+      "ikon"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "teenyicons",
+    "name": "Teenyicons",
+    "url": "https://teenyicons.com",
+    "npm": "teenyicons",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "icon"
+    ],
+    "price": "free",
+    "desc": "Küçük boyutlarda net kalan minimal ikonlar; 1px çizgi.",
+    "tags": [
+      "ikon",
+      "minimal"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "css-gg",
+    "name": "css.gg",
+    "url": "https://css.gg",
+    "npm": "css.gg",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "icon"
+    ],
+    "price": "free",
+    "desc": "Saf CSS ile çizilmiş 700+ ikon; SVG veya font gerekmez.",
+    "tags": [
+      "ikon",
+      "css"
+    ],
+    "license": "MIT",
+    "licenseSource": "https://github.com/astrit/css.gg/blob/master/LICENSE.md"
+  },
+  {
+    "slug": "weather-icons",
+    "name": "Weather Icons",
+    "url": "https://erikflowers.github.io/weather-icons",
+    "npm": "weather-icons",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "icon"
+    ],
+    "price": "free",
+    "desc": "Hava durumu ikonları ve animasyonlu varyantları.",
+    "tags": [
+      "ikon",
+      "hava"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "devicon",
+    "name": "Devicon",
+    "url": "https://devicon.dev",
+    "npm": "devicon",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "icon"
+    ],
+    "price": "free",
+    "desc": "Programlama dili ve araç logoları; dokümantasyon ve teknoloji sayfaları.",
+    "tags": [
+      "ikon",
+      "marka"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "material-design-icons",
+    "name": "Material Design Icons",
+    "url": "https://pictogrammers.com/library/mdi",
+    "npm": "@mdi/js",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "icon"
+    ],
+    "price": "free",
+    "desc": "Pictogrammers'ın 7000+ ikonluk dev seti; SVG path olarak gelir.",
+    "tags": [
+      "ikon",
+      "geniş"
+    ],
+    "license": "Apache-2.0"
+  },
+  {
+    "slug": "material-icons",
+    "name": "Material Icons",
+    "url": "https://fonts.google.com/icons",
+    "npm": "material-icons",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "icon"
+    ],
+    "price": "free",
+    "desc": "Google'ın klasik ikon fontu; tek satırla tüm seti kullan.",
+    "tags": [
+      "ikon",
+      "google"
+    ],
+    "license": "Apache-2.0"
+  },
+  {
+    "slug": "jam-icons",
+    "name": "Jam Icons",
+    "url": "https://jam-icons.com",
+    "npm": "jam-icons",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "icon"
+    ],
+    "price": "free",
+    "desc": "896 ikonluk set; SVG ve font olarak, sade çizgiler.",
+    "tags": [
+      "ikon"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "zondicons",
+    "name": "Zondicons",
+    "url": "https://www.zondicons.com",
+    "npm": "zondicons",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "icon"
+    ],
+    "price": "free",
+    "desc": "Steve Schoger'in 300 ikonluk seti; 20px ızgara.",
+    "tags": [
+      "ikon",
+      "minimal"
+    ],
+    "license": "CC-BY-4.0"
+  },
+  {
+    "slug": "typicons",
+    "name": "Typicons",
+    "url": "https://www.s-ings.com/typicons",
+    "npm": "typicons.font",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "icon"
+    ],
+    "price": "free",
+    "desc": "Font tabanlı 336 ikon; CSS ile renklendirilir.",
+    "tags": [
+      "ikon",
+      "font"
+    ],
+    "license": "CC-BY-SA + SIL OFL",
+    "licenseSource": "npm: (CC-BY-SA and SIL)",
+    "licenseStatus": "custom"
+  },
+  {
+    "slug": "entypo",
+    "name": "Entypo",
+    "url": "https://www.entypo.com",
+    "npm": "entypo",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "icon"
+    ],
+    "price": "free",
+    "desc": "411 ikonluk klasik set; font ve SVG olarak.",
+    "tags": [
+      "ikon",
+      "klasik"
+    ],
+    "license": "ISC"
+  },
+  {
+    "slug": "open-iconic",
+    "name": "Open Iconic",
+    "url": "https://useiconic.com/open",
+    "npm": "open-iconic",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "icon"
+    ],
+    "price": "free",
+    "desc": "223 ikonluk minimal set; MIT lisanslı, hafif.",
+    "tags": [
+      "ikon",
+      "minimal"
+    ],
+    "license": "MIT",
+    "licenseSource": "https://github.com/iconic/open-iconic"
+  },
+  {
+    "slug": "bytesize-icons",
+    "name": "Bytesize Icons",
+    "url": "https://danklammer.com/bytesize-icons",
+    "npm": "bytesize-icons",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "icon"
+    ],
+    "price": "free",
+    "desc": "101 ince çizgi ikon; SVG olarak tek tek kopyalanır.",
+    "tags": [
+      "ikon",
+      "minimal"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "unicons",
+    "name": "Unicons",
+    "url": "https://iconscout.com/unicons",
+    "npm": "@iconscout/react-unicons",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "icon"
+    ],
+    "price": "free",
+    "desc": "Iconscout'un 1000+ ikonluk seti; line, solid ve monochrome.",
+    "tags": [
+      "ikon"
+    ],
+    "license": "IconScout Simple License",
+    "licenseSource": "https://iconscout.com/licenses#simple",
+    "licenseStatus": "custom"
+  },
+  {
+    "slug": "line-awesome",
+    "name": "Line Awesome",
+    "url": "https://icons8.com/line-awesome",
+    "npm": "line-awesome",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "icon"
+    ],
+    "price": "free",
+    "desc": "Font Awesome'ın çizgi stiliyle yeniden çizilmiş 1544 ikonu.",
+    "tags": [
+      "ikon",
+      "font"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "flag-icons",
+    "name": "Flag Icons",
+    "url": "https://flagicons.lipis.dev",
+    "npm": "flag-icons",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "icon"
+    ],
+    "price": "free",
+    "desc": "Tüm ülke bayrakları; CSS sınıfıyla boyutlanan SVG seti.",
+    "tags": [
+      "ikon",
+      "bayrak"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "circle-flags",
+    "name": "Circle Flags",
+    "url": "https://hatscripts.github.io/circle-flags",
+    "npm": "circle-flags",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "icon"
+    ],
+    "price": "free",
+    "desc": "Yuvarlak ülke bayrakları; dil seçici ve profil alanları için.",
+    "tags": [
+      "ikon",
+      "bayrak"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "cryptocurrency-icons",
+    "name": "Cryptocurrency Icons",
+    "url": "https://cryptocurrencyicons.com",
+    "npm": "cryptocurrency-icons",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "icon"
+    ],
+    "price": "free",
+    "desc": "Kripto para logoları; SVG ve font olarak.",
+    "tags": [
+      "ikon",
+      "finans"
+    ],
+    "license": "CC0-1.0"
+  },
+  {
+    "slug": "simple-line-icons",
+    "name": "Simple Line Icons",
+    "url": "https://simplelineicons.com",
+    "npm": "simple-line-icons",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "icon"
+    ],
+    "price": "free",
+    "desc": "189 ince çizgi ikon; font ve SVG, hafif.",
+    "tags": [
+      "ikon",
+      "minimal"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "materialize",
+    "name": "Materialize",
+    "url": "https://materializecss.com",
+    "npm": "materialize-css",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "css-framework"
+    ],
+    "price": "free",
+    "desc": "Material Design'ı CSS framework olarak sunar; bileşenler jQuery ile.",
+    "tags": [
+      "material",
+      "prototip"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "material-design-lite",
+    "name": "Material Design Lite",
+    "url": "https://getmdl.io",
+    "npm": "material-design-lite",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "css-framework"
+    ],
+    "price": "free",
+    "desc": "Google'ın hafif Material CSS kiti; bağımlılıksız bileşenler.",
+    "tags": [
+      "material",
+      "hafif"
+    ],
+    "license": "Apache-2.0"
+  },
+  {
+    "slug": "bootswatch",
+    "name": "Bootswatch",
+    "url": "https://bootswatch.com",
+    "npm": "bootswatch",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "css-framework"
+    ],
+    "price": "free",
+    "desc": "Bootstrap için 25+ hazır tema; tek CSS dosyasıyla görünümü değiştir.",
+    "tags": [
+      "bootstrap",
+      "tema"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "fomantic-ui",
+    "name": "Fomantic UI",
+    "url": "https://fomantic-ui.com",
+    "npm": "fomantic-ui",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "css-framework"
+    ],
+    "price": "free",
+    "desc": "Semantic UI'nin aktif fork'u; zengin bileşen ve tema desteği.",
+    "tags": [
+      "semantic",
+      "kurumsal"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "semantic-ui",
+    "name": "Semantic UI",
+    "url": "https://semantic-ui.com",
+    "npm": "semantic-ui",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "css-framework"
+    ],
+    "price": "free",
+    "desc": "Anlamlı sınıf adlarıyla klasik UI framework'ü; bakımı durgun.",
+    "tags": [
+      "semantic",
+      "legacy"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "react-bootstrap",
+    "name": "React Bootstrap",
+    "url": "https://react-bootstrap.github.io",
+    "npm": "react-bootstrap",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "css-framework"
+    ],
+    "price": "free",
+    "desc": "Bootstrap'ın jQuery'siz React bileşenleri; tanıdık grid ve tema.",
+    "tags": [
+      "bootstrap",
+      "react"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "water-css",
+    "name": "Water.css",
+    "url": "https://watercss.kognise.dev",
+    "npm": "water.css",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "css-framework"
+    ],
+    "price": "free",
+    "desc": "Sınıf gerektirmeyen, doğru görünen minimal CSS; doküman sayfaları.",
+    "tags": [
+      "classless",
+      "minimal"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "simple-css",
+    "name": "Simple.css",
+    "url": "https://simplecss.org",
+    "npm": "simple.css",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "css-framework"
+    ],
+    "price": "free",
+    "desc": "Hızlıca okunabilir sayfa kuran classless CSS; ~10 KB.",
+    "tags": [
+      "classless",
+      "minimal"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "sakura-css",
+    "name": "Sakura",
+    "url": "https://oxal.org/projects/sakura",
+    "npm": "sakura.css",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "css-framework"
+    ],
+    "price": "free",
+    "desc": "Sıcak, editoryal görünümlü minimal CSS; blog ve notlar için.",
+    "tags": [
+      "classless",
+      "blog"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "mvp-css",
+    "name": "MVP.css",
+    "url": "https://andybrewer.github.io/mvp",
+    "npm": "mvp.css",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "css-framework"
+    ],
+    "price": "free",
+    "desc": "HTML etiketlerini doğrudan şekillendiren küçük CSS; landing taslağı.",
+    "tags": [
+      "classless",
+      "hafif"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "98-css",
+    "name": "98.css",
+    "url": "https://jdan.github.io/98.css",
+    "npm": "98.css",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "css-framework"
+    ],
+    "price": "free",
+    "desc": "Windows 98 estetiği; retro masaüstü arayüzleri için.",
+    "tags": [
+      "retro",
+      "windows"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "xp-css",
+    "name": "XP.css",
+    "url": "https://botoxparty.github.io/XP.css",
+    "npm": "xp.css",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "css-framework"
+    ],
+    "price": "free",
+    "desc": "Windows XP görünümü; nostaljik ve eğlenceli projeler.",
+    "tags": [
+      "retro",
+      "windows"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "7-css",
+    "name": "7.css",
+    "url": "https://khang-nd.github.io/7.css",
+    "npm": "7.css",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "css-framework"
+    ],
+    "price": "free",
+    "desc": "Windows 7 Aero estetiği; cam efektli retro bileşenler.",
+    "tags": [
+      "retro",
+      "windows"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "terminal-css",
+    "name": "Terminal CSS",
+    "url": "https://terminalcss.maty.ooo",
+    "npm": "terminal.css",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "css-framework"
+    ],
+    "price": "free",
+    "desc": "Terminal görünümlü, monospace CSS; geliştirici temaları.",
+    "tags": [
+      "retro",
+      "terminal"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "latex-css",
+    "name": "LaTeX.css",
+    "url": "https://latexcss.victorherraiz.com",
+    "npm": "latex.css",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "css-framework"
+    ],
+    "price": "free",
+    "desc": "LaTeX belgesi görünümü; akademik makale ve dokümanlar.",
+    "tags": [
+      "akademik",
+      "minimal"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "concrete-css",
+    "name": "Concrete.css",
+    "url": "https://concrete.style",
+    "npm": "concrete.css",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "css-framework"
+    ],
+    "price": "free",
+    "desc": "Brütalist, sade classless CSS; 3 KB'ın altında.",
+    "tags": [
+      "classless",
+      "brütalist"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "missing-css",
+    "name": "Missing.css",
+    "url": "https://missing.style",
+    "npm": "missing.css",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "css-framework"
+    ],
+    "price": "free",
+    "desc": "Classless temel + isteğe bağlı bileşenler; makul varsayılanlar.",
+    "tags": [
+      "classless",
+      "minimal"
+    ],
+    "license": "BSD-2-Clause",
+    "licenseSource": "npm: BSD 2-Clause"
+  },
+  {
+    "slug": "new-css",
+    "name": "new.css",
+    "url": "https://newcss.net",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "css-framework"
+    ],
+    "price": "free",
+    "desc": "Tek dosyalık classless CSS; HTML yaz, sayfa hazır.",
+    "tags": [
+      "classless",
+      "hafif"
+    ],
+    "license": "MIT",
+    "licenseSource": "https://github.com/xz/new.css"
+  },
+  {
+    "slug": "unocss",
+    "name": "UnoCSS",
+    "url": "https://unocss.dev",
+    "npm": "unocss",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "css-framework"
+    ],
+    "price": "free",
+    "desc": "Anında, talep üzerine çalışan atomic CSS motoru; Tailwind alternatifi.",
+    "tags": [
+      "utility",
+      "motor"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "master-css",
+    "name": "Master CSS",
+    "url": "https://master.co",
+    "npm": "@master/css",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "css-framework"
+    ],
+    "price": "free",
+    "desc": "Sınıf adından CSS üreten yeni nesil motor; gerçek zamanlı stil.",
+    "tags": [
+      "utility",
+      "motor"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "pure-css",
+    "name": "Pure CSS",
+    "url": "https://purecss.io",
+    "npm": "purecss",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "css-framework"
+    ],
+    "price": "free",
+    "desc": "Yahoo'nun 3.7 KB'lık modüler CSS seti; responsive grid dahil.",
+    "tags": [
+      "hafif",
+      "modüler"
+    ],
+    "license": "BSD-3-Clause"
+  },
+  {
+    "slug": "windicss",
+    "name": "Windi CSS",
+    "url": "https://windicss.org",
+    "npm": "windicss",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "css-framework"
+    ],
+    "price": "free",
+    "desc": "Tailwind uyumlu, talep üzerine çalışan utility motoru; bakımı durgun.",
+    "tags": [
+      "utility",
+      "motor"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "gravity-ui",
+    "name": "Gravity UI",
+    "url": "https://gravity-ui.com",
+    "npm": "@gravity-ui/uikit",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "design-system"
+    ],
+    "price": "free",
+    "desc": "Yandex'in tasarım sistemi; veri yoğun panel ve tablolar için olgun.",
+    "tags": [
+      "panel",
+      "kurumsal"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "lobe-ui",
+    "name": "Lobe UI",
+    "url": "https://ui.lobehub.com",
+    "npm": "@lobehub/ui",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "design-system",
+      "ai"
+    ],
+    "price": "free",
+    "desc": "LobeHub'un AI ürünleri için tasarlanmış bileşen kiti.",
+    "tags": [
+      "ai",
+      "panel"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "nord-components",
+    "name": "Nord Design System",
+    "url": "https://nordhealth.design",
+    "npm": "@nordhealth/components",
+    "fw": [
+      "wc"
+    ],
+    "kinds": [
+      "design-system"
+    ],
+    "price": "free",
+    "desc": "Nord Health'in web component tabanlı sağlık odaklı tasarım sistemi.",
+    "tags": [
+      "sağlık",
+      "kurumsal"
+    ],
+    "license": "Custom (bkz. LICENSE.md)",
+    "licenseSource": "https://github.com/nordhealth/web-components",
+    "licenseStatus": "custom"
+  },
+  {
+    "slug": "uswds",
+    "name": "U.S. Web Design System",
+    "url": "https://designsystem.digital.gov",
+    "npm": "uswds",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "design-system"
+    ],
+    "price": "free",
+    "desc": "ABD hükümetinin erişilebilirlik odaklı tasarım sistemi.",
+    "tags": [
+      "erişilebilirlik",
+      "kurumsal"
+    ],
+    "license": "CC0-1.0",
+    "licenseSource": "https://github.com/uswds/uswds/blob/develop/LICENSE.md"
+  },
+  {
+    "slug": "govuk-frontend",
+    "name": "GOV.UK Design System",
+    "url": "https://design-system.service.gov.uk",
+    "npm": "govuk-frontend",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "design-system"
+    ],
+    "price": "free",
+    "desc": "İngiltere kamu hizmeti tasarım sistemi; form ve erişilebilirlik dersleri.",
+    "tags": [
+      "erişilebilirlik",
+      "form"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "nhsuk-frontend",
+    "name": "NHS.UK Frontend",
+    "url": "https://service-manual.nhs.uk/design-system",
+    "npm": "nhsuk-frontend",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "design-system"
+    ],
+    "price": "free",
+    "desc": "NHS'in sade, yüksek kontrastlı ve erişilebilir tasarım sistemi.",
+    "tags": [
+      "erişilebilirlik",
+      "sağlık"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "react-admin",
+    "name": "React Admin",
+    "url": "https://marmelab.com/react-admin",
+    "npm": "react-admin",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "admin"
+    ],
+    "price": "free",
+    "desc": "REST/GraphQL backend'e bağlanan hazır admin framework'ü; CRUD ekranları.",
+    "tags": [
+      "admin",
+      "panel",
+      "crud"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "refine",
+    "name": "Refine",
+    "url": "https://refine.dev",
+    "npm": "@refinedev/core",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "admin"
+    ],
+    "price": "free",
+    "desc": "Headless admin framework; kendi UI kitinle iç panel kur.",
+    "tags": [
+      "admin",
+      "headless",
+      "crud"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "adminjs",
+    "name": "AdminJS",
+    "url": "https://adminjs.co",
+    "npm": "adminjs",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "admin"
+    ],
+    "price": "free",
+    "desc": "Node.js uygulamalarına otomatik admin paneli ekleyen framework.",
+    "tags": [
+      "admin",
+      "node"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "filament",
+    "name": "Filament",
+    "url": "https://filamentphp.com",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "admin"
+    ],
+    "price": "free",
+    "desc": "Laravel için Tailwind tabanlı admin paneli; kaynak yönetimi hazır.",
+    "tags": [
+      "admin",
+      "laravel"
+    ],
+    "license": "MIT",
+    "licenseSource": "https://github.com/filamentphp/filament"
+  },
+  {
+    "slug": "mary-ui",
+    "name": "Mary UI",
+    "url": "https://mary-ui.com",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "admin"
+    ],
+    "price": "free",
+    "desc": "Laravel Livewire + daisyUI bileşen kiti; hızlı panel geliştirme.",
+    "tags": [
+      "admin",
+      "laravel",
+      "tailwind"
+    ],
+    "license": "MIT",
+    "licenseSource": "https://github.com/robsontenorio/mary"
+  },
+  {
+    "slug": "tallstackui",
+    "name": "TallStackUI",
+    "url": "https://tallstackui.com",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "admin"
+    ],
+    "price": "free",
+    "desc": "Laravel TALL stack için Tailwind bileşenleri; form ve tablo odaklı.",
+    "tags": [
+      "admin",
+      "laravel"
+    ],
+    "license": "MIT",
+    "licenseSource": "https://github.com/tallstackui/tallstackui"
+  },
+  {
+    "slug": "wireui",
+    "name": "WireUI",
+    "url": "https://wireui.dev",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "admin"
+    ],
+    "price": "free",
+    "desc": "Laravel Livewire + Tailwind bileşen seti; modal ve form hazır.",
+    "tags": [
+      "admin",
+      "laravel"
+    ],
+    "license": "MIT",
+    "licenseSource": "https://github.com/wireui/wireui"
+  },
+  {
+    "slug": "soft-ui-dashboard",
+    "name": "Soft UI Dashboard",
+    "url": "https://www.creative-tim.com/product/soft-ui-dashboard",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "admin"
+    ],
+    "price": "free",
+    "desc": "Creative Tim'in ücretsiz yumuşak gölgeli dashboard şablonu.",
+    "tags": [
+      "admin",
+      "dashboard"
+    ],
+    "license": "MIT",
+    "licenseSource": "https://github.com/creativetimofficial/soft-ui-dashboard"
+  },
+  {
+    "slug": "argon-dashboard",
+    "name": "Argon Dashboard",
+    "url": "https://www.creative-tim.com/product/argon-dashboard",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "admin"
+    ],
+    "price": "free",
+    "desc": "Bootstrap tabanlı, ücretsiz Argon dashboard şablonu.",
+    "tags": [
+      "admin",
+      "dashboard"
+    ],
+    "license": "MIT",
+    "licenseSource": "https://github.com/creativetimofficial/argon-dashboard"
+  },
+  {
+    "slug": "material-dashboard",
+    "name": "Material Dashboard",
+    "url": "https://www.creative-tim.com/product/material-dashboard",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "admin"
+    ],
+    "price": "free",
+    "desc": "Creative Tim'in ücretsiz Material dashboard şablonu.",
+    "tags": [
+      "admin",
+      "material"
+    ],
+    "license": "MIT",
+    "licenseSource": "https://github.com/creativetimofficial/material-dashboard"
+  },
+  {
+    "slug": "black-dashboard",
+    "name": "Black Dashboard",
+    "url": "https://www.creative-tim.com/product/black-dashboard",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "admin"
+    ],
+    "price": "free",
+    "desc": "Koyu temalı, ücretsiz Bootstrap dashboard şablonu.",
+    "tags": [
+      "admin",
+      "koyu tema"
+    ],
+    "license": "MIT",
+    "licenseSource": "https://github.com/creativetimofficial/black-dashboard"
+  },
+  {
+    "slug": "paper-dashboard",
+    "name": "Paper Dashboard",
+    "url": "https://www.creative-tim.com/product/paper-dashboard",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "admin"
+    ],
+    "price": "free",
+    "desc": "Kağıt dokulu, ücretsiz sade dashboard şablonu.",
+    "tags": [
+      "admin",
+      "minimal"
+    ],
+    "license": "MIT",
+    "licenseSource": "https://github.com/creativetimofficial/paper-dashboard"
+  },
+  {
+    "slug": "light-bootstrap-dashboard",
+    "name": "Light Bootstrap Dashboard",
+    "url": "https://www.creative-tim.com/product/light-bootstrap-dashboard",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "admin"
+    ],
+    "price": "free",
+    "desc": "Hafif ve temiz ücretsiz Bootstrap admin şablonu.",
+    "tags": [
+      "admin",
+      "bootstrap"
+    ],
+    "license": "MIT",
+    "licenseSource": "https://github.com/creativetimofficial/light-bootstrap-dashboard"
+  },
+  {
+    "slug": "sb-admin-2",
+    "name": "SB Admin 2",
+    "url": "https://startbootstrap.com/theme/sb-admin-2",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "admin"
+    ],
+    "price": "free",
+    "desc": "StartBootstrap'ın ücretsiz, Bootstrap 4 tabanlı klasik admin teması.",
+    "tags": [
+      "admin",
+      "bootstrap"
+    ],
+    "license": "MIT",
+    "licenseSource": "https://github.com/StartBootstrap/startbootstrap-sb-admin-2"
+  },
+  {
+    "slug": "tailadmin",
+    "name": "TailAdmin",
+    "url": "https://tailadmin.com",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "admin"
+    ],
+    "price": "free",
+    "desc": "Tailwind tabanlı ücretsiz admin dashboard; React/Next sürümü var.",
+    "tags": [
+      "admin",
+      "tailwind"
+    ],
+    "license": "MIT",
+    "licenseSource": "https://github.com/TailAdmin/free-nextjs-admin-dashboard"
+  },
+  {
+    "slug": "plainadmin",
+    "name": "PlainAdmin",
+    "url": "https://plainadmin.com",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "admin"
+    ],
+    "price": "free",
+    "desc": "Bağımlılıksız, Bootstrap'sız ücretsiz admin şablonu.",
+    "tags": [
+      "admin",
+      "hafif"
+    ],
+    "license": "Custom (ücretsiz sürüm, şartlar sitede)",
+    "licenseSource": "https://plainadmin.com",
+    "licenseStatus": "custom"
+  },
+  {
+    "slug": "cleave-js",
+    "name": "Cleave.js",
+    "url": "https://nosir.github.io/cleave.js",
+    "npm": "cleave.js",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "form"
+    ],
+    "price": "free",
+    "desc": "Yazarken biçimlendiren input maskesi; kart ve telefon numaraları.",
+    "tags": [
+      "form",
+      "maske"
+    ],
+    "license": "Apache-2.0"
+  },
+  {
+    "slug": "imask",
+    "name": "IMask",
+    "url": "https://imask.js.org",
+    "npm": "imask",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "form"
+    ],
+    "price": "free",
+    "desc": "Güçlü input maskesi; tarih, para ve regex tabanlı desenler.",
+    "tags": [
+      "form",
+      "maske"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "maskito",
+    "name": "Maskito",
+    "url": "https://maskito.dev",
+    "npm": "@maskito/core",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "form"
+    ],
+    "price": "free",
+    "desc": "Taiga UI ekibinin modern, framework bağımsız input maskesi.",
+    "tags": [
+      "form",
+      "maske"
+    ],
+    "license": "Apache-2.0"
+  },
+  {
+    "slug": "react-number-format",
+    "name": "React Number Format",
+    "url": "https://s-yadav.github.io/react-number-format",
+    "npm": "react-number-format",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "form"
+    ],
+    "price": "free",
+    "desc": "Para, yüzde ve telefon girişleri; binlik ayırıcı ve maske.",
+    "tags": [
+      "form",
+      "sayı"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "react-phone-number-input",
+    "name": "React Phone Number Input",
+    "url": "https://catamphetamine.github.io/react-phone-number-input",
+    "npm": "react-phone-number-input",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "form"
+    ],
+    "price": "free",
+    "desc": "Ülke bayraklı telefon girişi; E.164 doğrulama ve formatlama.",
+    "tags": [
+      "form",
+      "telefon"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "intl-tel-input",
+    "name": "International Telephone Input",
+    "url": "https://intl-tel-input.com",
+    "npm": "intl-tel-input",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "form"
+    ],
+    "price": "free",
+    "desc": "Ülke seçimli telefon input'u; uluslararası doğrulama.",
+    "tags": [
+      "form",
+      "telefon"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "tom-select",
+    "name": "Tom Select",
+    "url": "https://tom-select.js.org",
+    "npm": "tom-select",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "form"
+    ],
+    "price": "free",
+    "desc": "Hafif, bağımlılıksız select/autocomplete; etiket ve uzak arama.",
+    "tags": [
+      "form",
+      "select"
+    ],
+    "license": "Apache-2.0"
+  },
+  {
+    "slug": "choices-js",
+    "name": "Choices.js",
+    "url": "https://choices-js.github.io/Choices",
+    "npm": "choices.js",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "form"
+    ],
+    "price": "free",
+    "desc": "Özelleştirilebilir select, çoklu seçim ve etiket girişi.",
+    "tags": [
+      "form",
+      "select"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "pikaday",
+    "name": "Pikaday",
+    "url": "https://pikaday.com",
+    "npm": "pikaday",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "date"
+    ],
+    "price": "free",
+    "desc": "Küçük boyutlu, bağımlılıksız tarih seçici.",
+    "tags": [
+      "takvim",
+      "hafif"
+    ],
+    "license": "MIT",
+    "licenseSource": "npm: (0BSD OR MIT) — MIT seçildi"
+  },
+  {
+    "slug": "litepicker",
+    "name": "Litepicker",
+    "url": "https://litepicker.com",
+    "npm": "litepicker",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "date"
+    ],
+    "price": "free",
+    "desc": "Aralık seçimli, bağımlılıksız tarih aralığı picker'ı.",
+    "tags": [
+      "takvim",
+      "aralık"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "air-datepicker",
+    "name": "Air Datepicker",
+    "url": "https://air-datepicker.com",
+    "npm": "air-datepicker",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "date"
+    ],
+    "price": "free",
+    "desc": "Hafif, çok dilli tarih seçici; klavye ve aralık desteği.",
+    "tags": [
+      "takvim"
+    ],
+    "license": "MIT"
+  }
+]

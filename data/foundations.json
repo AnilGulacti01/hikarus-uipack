@@ -1,0 +1,475 @@
+[
+  {
+    "slug": "radix-ui",
+    "name": "Radix UI",
+    "url": "https://www.radix-ui.com/primitives",
+    "npm": "radix-ui",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "headless"
+    ],
+    "price": "free",
+    "desc": "Erişilebilir davranış katmanı; görünümü tamamen sen yazarsın.",
+    "tags": [
+      "erişilebilirlik",
+      "tasarım sistemi"
+    ],
+    "popular": true,
+    "license": "MIT"
+  },
+  {
+    "slug": "headless-ui",
+    "name": "Headless UI",
+    "url": "https://headlessui.com",
+    "npm": "@headlessui/react",
+    "fw": [
+      "react",
+      "vue"
+    ],
+    "kinds": [
+      "headless"
+    ],
+    "price": "free",
+    "desc": "Tailwind ekibiyle uyumlu, stillenmemiş erişilebilir bileşenler.",
+    "tags": [
+      "erişilebilirlik",
+      "tailwind"
+    ],
+    "popular": true,
+    "license": "MIT"
+  },
+  {
+    "slug": "react-aria",
+    "name": "React Aria",
+    "url": "https://react-spectrum.adobe.com/react-aria",
+    "npm": "react-aria-components",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "headless"
+    ],
+    "price": "free",
+    "desc": "Adobe'nin erişilebilirlik standardı; klavye, odak ve ekran okuyucu eksiksiz.",
+    "tags": [
+      "erişilebilirlik",
+      "form"
+    ],
+    "popular": true,
+    "license": "Apache-2.0"
+  },
+  {
+    "slug": "ariakit",
+    "name": "Ariakit",
+    "url": "https://ariakit.org",
+    "npm": "ariakit",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "headless"
+    ],
+    "price": "free",
+    "desc": "Erişilebilir, kompozisyonu kolay headless React bileşenleri.",
+    "tags": [
+      "erişilebilirlik",
+      "overlay"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "ark-ui",
+    "name": "Ark UI",
+    "url": "https://ark-ui.com",
+    "npm": "@ark-ui/react",
+    "fw": [
+      "react",
+      "vue",
+      "svelte",
+      "solid"
+    ],
+    "kinds": [
+      "headless"
+    ],
+    "price": "free",
+    "desc": "State machine tabanlı headless katman; tek API ile dört framework.",
+    "tags": [
+      "erişilebilirlik",
+      "çoklu framework"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "base-ui",
+    "name": "Base UI",
+    "url": "https://base-ui.com",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "headless"
+    ],
+    "price": "free",
+    "desc": "Radix ve MUI ekiplerinden yeni nesil unstyled bileşenler.",
+    "tags": [
+      "erişilebilirlik",
+      "yeni"
+    ],
+    "license": "MIT",
+    "licenseSource": "https://github.com/mui/base-ui"
+  },
+  {
+    "slug": "kobalte",
+    "name": "Kobalte",
+    "url": "https://kobalte.dev",
+    "npm": "@kobalte/core",
+    "fw": [
+      "solid"
+    ],
+    "kinds": [
+      "headless"
+    ],
+    "price": "free",
+    "desc": "SolidJS için erişilebilir, stillenmemiş bileşenler.",
+    "tags": [
+      "erişilebilirlik",
+      "solid"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "melt-ui",
+    "name": "Melt UI",
+    "url": "https://melt-ui.com",
+    "npm": "@melt-ui/svelte",
+    "fw": [
+      "svelte"
+    ],
+    "kinds": [
+      "headless"
+    ],
+    "price": "free",
+    "desc": "Svelte için builder API'li headless katman; davranış verir, HTML'i sen yazarsın.",
+    "tags": [
+      "erişilebilirlik",
+      "svelte"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "bits-ui",
+    "name": "Bits UI",
+    "url": "https://bits-ui.com",
+    "npm": "bits-ui",
+    "fw": [
+      "svelte"
+    ],
+    "kinds": [
+      "headless"
+    ],
+    "price": "free",
+    "desc": "Svelte 5 için shadcn tarzı, kompoz edilebilir headless bileşenler.",
+    "tags": [
+      "erişilebilirlik",
+      "svelte"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "park-ui",
+    "name": "Park UI",
+    "url": "https://park-ui.com",
+    "fw": [
+      "react",
+      "vue",
+      "solid"
+    ],
+    "kinds": [
+      "headless",
+      "tailwind-kit"
+    ],
+    "price": "free",
+    "desc": "Ark UI + Panda CSS tarifleri; headless davranışa şık bir görünüm ekler.",
+    "tags": [
+      "tasarım sistemi",
+      "panda css"
+    ],
+    "license": "MIT",
+    "licenseSource": "https://github.com/cschroeter/park-ui"
+  },
+  {
+    "slug": "bootstrap",
+    "name": "Bootstrap",
+    "url": "https://getbootstrap.com",
+    "npm": "bootstrap",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "css-framework"
+    ],
+    "price": "free",
+    "desc": "En yaygın CSS framework'ü; tanıdık grid ve hızlı prototip için güvenli liman.",
+    "tags": [
+      "prototip",
+      "kurumsal"
+    ],
+    "popular": true,
+    "license": "MIT"
+  },
+  {
+    "slug": "tailwindcss",
+    "name": "Tailwind CSS",
+    "url": "https://tailwindcss.com",
+    "npm": "tailwindcss",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "css-framework"
+    ],
+    "price": "free",
+    "desc": "Utility-first motor; bu katalogdaki kitlerin büyük kısmının temeli.",
+    "tags": [
+      "utility",
+      "tasarım sistemi"
+    ],
+    "popular": true,
+    "license": "MIT"
+  },
+  {
+    "slug": "bulma",
+    "name": "Bulma",
+    "url": "https://bulma.io",
+    "npm": "bulma",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "css-framework"
+    ],
+    "price": "free",
+    "desc": "Sade, flexbox tabanlı, JavaScript gerektirmeyen CSS framework.",
+    "tags": [
+      "prototip",
+      "hafif"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "foundation",
+    "name": "Foundation",
+    "url": "https://get.foundation",
+    "npm": "foundation-sites",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "css-framework"
+    ],
+    "price": "free",
+    "desc": "Kurumsal ve erişilebilirlik odaklı, email desteği de olan sağlam framework.",
+    "tags": [
+      "kurumsal",
+      "email"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "uikit",
+    "name": "UIkit",
+    "url": "https://getuikit.com",
+    "npm": "uikit",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "css-framework"
+    ],
+    "price": "free",
+    "desc": "Bağımsız, hafif ve çok yönlü bileşen framework'ü.",
+    "tags": [
+      "hafif",
+      "prototip"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "pico-css",
+    "name": "Pico CSS",
+    "url": "https://picocss.com",
+    "npm": "@picocss/pico",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "css-framework"
+    ],
+    "price": "free",
+    "desc": "Neredeyse sıfır sınıfla şık görünen minimalist CSS; içerik siteleri için ideal.",
+    "tags": [
+      "minimal",
+      "blog",
+      "hafif"
+    ],
+    "popular": true,
+    "license": "MIT"
+  },
+  {
+    "slug": "nes-css",
+    "name": "NES.css",
+    "url": "https://nostalgic-css.github.io/NES.css",
+    "npm": "nes.css",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "css-framework"
+    ],
+    "price": "free",
+    "desc": "8-bit oyun estetiği; retro ve eğlenceli projeler için.",
+    "tags": [
+      "retro",
+      "oyun"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "paper-css",
+    "name": "Paper CSS",
+    "url": "https://www.getpapercss.com",
+    "npm": "papercss",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "css-framework"
+    ],
+    "price": "free",
+    "desc": "El çizimi, kağıt görünümlü özgün stil; kişisel projelerde fark yaratır.",
+    "tags": [
+      "retro",
+      "kişisel"
+    ],
+    "license": "ISC"
+  },
+  {
+    "slug": "spectre-css",
+    "name": "Spectre.css",
+    "url": "https://picturepan2.github.io/spectre",
+    "npm": "spectre.css",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "css-framework"
+    ],
+    "price": "free",
+    "desc": "Hafif, modern ve ölçülü CSS framework; util sınıfları da var.",
+    "tags": [
+      "hafif"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "milligram",
+    "name": "Milligram",
+    "url": "https://milligram.io",
+    "npm": "milligram",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "css-framework"
+    ],
+    "price": "free",
+    "desc": "2 KB'lık minimal framework; tipografi odaklı, neredeyse sıfır yapılandırma.",
+    "tags": [
+      "minimal",
+      "hafif"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "tachyons",
+    "name": "Tachyons",
+    "url": "https://tachyons.io",
+    "npm": "tachyons",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "css-framework"
+    ],
+    "price": "free",
+    "desc": "Fonksiyonel CSS'in öncüsü; küçük sınıf setiyle hızlı düzen.",
+    "tags": [
+      "utility",
+      "hafif"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "open-props",
+    "name": "Open Props",
+    "url": "https://open-props.style",
+    "npm": "open-props",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "css-framework"
+    ],
+    "price": "free",
+    "desc": "Hazır CSS değişkenleri koleksiyonu; kendi tasarım sistemini kurmak için süper.",
+    "tags": [
+      "tasarım sistemi",
+      "utility"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "tw-elements",
+    "name": "TW Elements",
+    "url": "https://tw-elements.com",
+    "npm": "tw-elements",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "css-framework",
+      "tailwind-kit"
+    ],
+    "price": "free",
+    "desc": "Bootstrap benzeri hazır Tailwind bileşenleri; JS davranışları da pakette.",
+    "tags": [
+      "prototip",
+      "tailwind"
+    ],
+    "license": "MIT",
+    "licenseSource": "https://github.com/tw-elements/tw-elements"
+  },
+  {
+    "slug": "adminlte",
+    "name": "AdminLTE",
+    "url": "https://adminlte.io",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "css-framework",
+      "admin"
+    ],
+    "price": "free",
+    "desc": "Klasik Bootstrap admin şablonu; hazır sidebar, tablo ve widget düzenleri.",
+    "tags": [
+      "admin",
+      "panel",
+      "bootstrap"
+    ],
+    "license": "MIT",
+    "licenseSource": "https://github.com/ColorlibHQ/AdminLTE"
+  }
+]

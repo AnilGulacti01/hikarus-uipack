@@ -1,0 +1,262 @@
+{
+  "_readme": "npm lisans alanı SPDX döndürmeyen (LICENSE dosyasına atıf yapan) veya npm'de paketi olmayan seçki kayıtları için elle doğrulanmış lisanslar. licenseStatus=custom: ücretsiz ama permissif değil (kullanım kısıtı var) — skill kullanıcıya bunu söylemeli.",
+  "prime-react": {
+    "license": "MIT",
+    "licenseSource": "https://github.com/primefaces/primereact/blob/master/LICENSE.md"
+  },
+  "prime-vue": {
+    "license": "MIT",
+    "licenseSource": "https://github.com/primefaces/primevue/blob/master/LICENSE.md"
+  },
+  "prime-ng": {
+    "license": "MIT",
+    "licenseSource": "https://github.com/primefaces/primeng/blob/master/LICENSE.md"
+  },
+  "css-gg": {
+    "license": "MIT",
+    "licenseSource": "https://github.com/astrit/css.gg/blob/master/LICENSE.md"
+  },
+  "tw-elements": {
+    "license": "MIT",
+    "licenseSource": "https://github.com/tw-elements/tw-elements"
+  },
+  "preline": {
+    "license": "MIT",
+    "licenseSource": "https://github.com/htmlstreamofficial/preline/blob/master/LICENSE"
+  },
+  "boxicons": {
+    "license": "MIT",
+    "licenseSource": "npm: (CC-BY-4.0 OR OFL-1.1 OR MIT) — MIT seçildi"
+  },
+  "pikaday": {
+    "license": "MIT",
+    "licenseSource": "npm: (0BSD OR MIT) — MIT seçildi"
+  },
+  "tremor": {
+    "license": "Apache-2.0",
+    "licenseSource": "npm: Apache 2.0"
+  },
+  "missing-css": {
+    "license": "BSD-2-Clause",
+    "licenseSource": "npm: BSD 2-Clause"
+  },
+  "uswds": {
+    "license": "CC0-1.0",
+    "licenseSource": "https://github.com/uswds/uswds/blob/develop/LICENSE.md"
+  },
+  "apexcharts": {
+    "license": "Custom (dual license, key required)",
+    "licenseStatus": "custom",
+    "licenseSource": "https://github.com/apexcharts/apexcharts.js/blob/master/LICENSE.md"
+  },
+  "gsap": {
+    "license": "Custom (GSAP standard no-charge license)",
+    "licenseStatus": "custom",
+    "licenseSource": "https://gsap.com/standard-license"
+  },
+  "polaris": {
+    "license": "Custom (MIT-based, Shopify apps only)",
+    "licenseStatus": "custom",
+    "licenseSource": "https://github.com/Shopify/polaris/blob/main/polaris-react/README.md"
+  },
+  "nord-components": {
+    "license": "Custom (bkz. LICENSE.md)",
+    "licenseStatus": "custom",
+    "licenseSource": "https://github.com/nordhealth/web-components"
+  },
+  "typicons": {
+    "license": "CC-BY-SA + SIL OFL",
+    "licenseStatus": "custom",
+    "licenseSource": "npm: (CC-BY-SA and SIL)"
+  },
+  "unicons": {
+    "license": "IconScout Simple License",
+    "licenseStatus": "custom",
+    "licenseSource": "https://iconscout.com/licenses#simple"
+  },
+  "adminlte": {
+    "license": "MIT",
+    "licenseSource": "https://github.com/ColorlibHQ/AdminLTE"
+  },
+  "ai-elements": {
+    "license": "MIT",
+    "licenseSource": "https://github.com/vercel/ai-elements"
+  },
+  "akar-icons": {
+    "license": "MIT",
+    "licenseSource": "https://github.com/artcoholic/akar-icons"
+  },
+  "animata": {
+    "license": "MIT",
+    "licenseSource": "https://github.com/codse/animata"
+  },
+  "argon-dashboard": {
+    "license": "MIT",
+    "licenseSource": "https://github.com/creativetimofficial/argon-dashboard"
+  },
+  "black-dashboard": {
+    "license": "MIT",
+    "licenseSource": "https://github.com/creativetimofficial/black-dashboard"
+  },
+  "light-bootstrap-dashboard": {
+    "license": "MIT",
+    "licenseSource": "https://github.com/creativetimofficial/light-bootstrap-dashboard"
+  },
+  "material-dashboard": {
+    "license": "MIT",
+    "licenseSource": "https://github.com/creativetimofficial/material-dashboard"
+  },
+  "paper-dashboard": {
+    "license": "MIT",
+    "licenseSource": "https://github.com/creativetimofficial/paper-dashboard"
+  },
+  "soft-ui-dashboard": {
+    "license": "MIT",
+    "licenseSource": "https://github.com/creativetimofficial/soft-ui-dashboard"
+  },
+  "base-ui": {
+    "license": "MIT",
+    "licenseSource": "https://github.com/mui/base-ui"
+  },
+  "cult-ui": {
+    "license": "MIT",
+    "licenseSource": "https://github.com/nolly-studio/cult-ui"
+  },
+  "eldora-ui": {
+    "license": "MIT",
+    "licenseSource": "https://github.com/eldoraui/eldoraui"
+  },
+  "filament": {
+    "license": "MIT",
+    "licenseSource": "https://github.com/filamentphp/filament"
+  },
+  "float-ui": {
+    "license": "MIT",
+    "licenseSource": "https://github.com/MarsX-dev/floatui"
+  },
+  "hexta-ui": {
+    "license": "MIT",
+    "licenseSource": "https://github.com/preetsuthar17/HextaUI"
+  },
+  "horizon-ui": {
+    "license": "MIT",
+    "licenseSource": "https://github.com/horizon-ui/horizon-ui-chakra"
+  },
+  "hyperui": {
+    "license": "MIT",
+    "licenseSource": "https://github.com/markmead/hyperui"
+  },
+  "inspira-ui": {
+    "license": "MIT",
+    "licenseSource": "https://github.com/unovue/inspira-ui"
+  },
+  "kokonut-ui": {
+    "license": "MIT",
+    "licenseSource": "https://github.com/kokonut-labs/kokonutui"
+  },
+  "magic-ui": {
+    "license": "MIT",
+    "licenseSource": "https://github.com/magicuidesign/magicui"
+  },
+  "mary-ui": {
+    "license": "MIT",
+    "licenseSource": "https://github.com/robsontenorio/mary"
+  },
+  "material-symbols": {
+    "license": "Apache-2.0",
+    "licenseSource": "https://github.com/google/material-design-icons"
+  },
+  "meraki-ui": {
+    "license": "MIT",
+    "licenseSource": "https://github.com/merakiui/merakiui"
+  },
+  "new-css": {
+    "license": "MIT",
+    "licenseSource": "https://github.com/xz/new.css"
+  },
+  "origin-ui": {
+    "license": "MIT",
+    "licenseSource": "https://github.com/origin-space/originui"
+  },
+  "park-ui": {
+    "license": "MIT",
+    "licenseSource": "https://github.com/cschroeter/park-ui"
+  },
+  "prompt-kit": {
+    "license": "MIT",
+    "licenseSource": "https://github.com/ibelick/prompt-kit"
+  },
+  "react-bits": {
+    "license": "MIT",
+    "licenseSource": "https://github.com/DavidHDev/react-bits"
+  },
+  "sailboat-ui": {
+    "license": "MIT",
+    "licenseSource": "https://github.com/sailboatui/sailboatui"
+  },
+  "sb-admin-2": {
+    "license": "MIT",
+    "licenseSource": "https://github.com/StartBootstrap/startbootstrap-sb-admin-2"
+  },
+  "shadcn-admin": {
+    "license": "MIT",
+    "licenseSource": "https://github.com/satnaing/shadcn-admin"
+  },
+  "tailadmin": {
+    "license": "MIT",
+    "licenseSource": "https://github.com/TailAdmin/free-nextjs-admin-dashboard"
+  },
+  "tallstackui": {
+    "license": "MIT",
+    "licenseSource": "https://github.com/tallstackui/tallstackui"
+  },
+  "vaadin": {
+    "license": "Apache-2.0",
+    "licenseSource": "https://github.com/vaadin/web-components"
+  },
+  "web-awesome": {
+    "license": "MIT",
+    "licenseSource": "https://github.com/shoelace-style/webawesome"
+  },
+  "wireui": {
+    "license": "MIT",
+    "licenseSource": "https://github.com/wireui/wireui"
+  },
+  "spectrum-web-components": {
+    "license": "Apache-2.0",
+    "licenseSource": "https://github.com/adobe/spectrum-web-components"
+  },
+  "21st-dev": {
+    "license": "Custom (bileşen başına değişir, pro üyeler var)",
+    "licenseStatus": "custom",
+    "licenseSource": "https://21st.dev"
+  },
+  "aceternity-ui": {
+    "license": "Custom (bileşenler ücretsiz, şablonlar ücretli)",
+    "licenseStatus": "custom",
+    "licenseSource": "https://ui.aceternity.com"
+  },
+  "shadcnblocks": {
+    "license": "Custom (ücretsiz + pro bloklar)",
+    "licenseStatus": "custom",
+    "licenseSource": "https://www.shadcnblocks.com"
+  },
+  "tailwindcomponents": {
+    "license": "Custom (topluluk snippet'leri, karma)",
+    "licenseStatus": "custom",
+    "licenseSource": "https://tailwindcomponents.com"
+  },
+  "plainadmin": {
+    "license": "Custom (ücretsiz sürüm, şartlar sitede)",
+    "licenseStatus": "custom",
+    "licenseSource": "https://plainadmin.com"
+  },
+  "open-iconic": {
+    "license": "MIT",
+    "licenseSource": "https://github.com/iconic/open-iconic"
+  },
+  "glide-data-grid": {
+    "license": "MIT",
+    "licenseSource": "https://github.com/glideapps/glide-data-grid"
+  }
+}

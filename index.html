@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hikarus UIPack — Profesyonel UI paketleri kataloğu</title>
+  <meta name="description" content="Buton, form, tablo, grafik, ikon ve daha fazlası için 2.500+ ücretsiz UI paketi. Kategori, framework ve kaynağa göre filtrele." />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="./">
+        <span class="brand-mark">HU</span>
+        <span class="brand-name">HIKARUS <em>UIPACK</em></span>
+      </a>
+      <label class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+        <input id="q" type="search" placeholder="Ara: buton, form, dashboard, ikon…" autocomplete="off" aria-label="Paket ara" />
+        <kbd>/</kbd>
+      </label>
+      <nav class="topnav">
+        <a href="#katalog">Katalog</a>
+        <a href="#nasil">Nasıl kullanılır</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow"><span id="total-label">2.300+</span> paket · tamamı ücretsiz</p>
+      <h1>Profesyonel UI paketleri,<br /><span>tek arama kutusunda.</span></h1>
+      <p class="lede">
+        Butondan veri tablosuna, grafikten ikon setine kadar internetteki UI kütüphaneleri.
+        Hepsi ücretsiz lisanslı: elle seçilmiş seçki + npm registry taraması. Kurulum komutunu kopyala.
+      </p>
+      <div class="stat-row" id="stats" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <main class="wrap" id="katalog">
+    <div class="filters">
+      <div class="chips" id="kind-chips" role="group" aria-label="Kategori"></div>
+      <div class="selects">
+        <label class="select">
+          <span>Framework</span>
+          <select id="fw">
+            <option value="">Hepsi</option>
+            <option value="react">React</option>
+            <option value="vue">Vue</option>
+            <option value="svelte">Svelte</option>
+            <option value="angular">Angular</option>
+            <option value="solid">Solid</option>
+            <option value="preact">Preact</option>
+            <option value="wc">Web Components</option>
+            <option value="native">React Native</option>
+            <option value="any">Framework-agnostik</option>
+          </select>
+        </label>
+        <label class="select">
+          <span>Stil</span>
+          <select id="style">
+            <option value="">Hepsi</option>
+            <option value="headless">Headless</option>
+            <option value="styled">Styled</option>
+            <option value="tailwind">Tailwind</option>
+            <option value="css">CSS</option>
+            <option value="scss">SCSS</option>
+            <option value="css-in-js">CSS-in-JS</option>
+          </select>
+        </label>
+        <label class="select">
+          <span>Kaynak</span>
+          <select id="source">
+            <option value="">Hepsi</option>
+            <option value="curated">Seçki</option>
+            <option value="npm">npm taraması</option>
+          </select>
+        </label>
+        <label class="select">
+          <span>Sırala</span>
+          <select id="sort">
+            <option value="popular">Popüler</option>
+            <option value="downloads">Haftalık indirme</option>
+            <option value="name">İsim (A–Z)</option>
+          </select>
+        </label>
+        <button class="reset" id="reset" type="button">Sıfırla</button>
+      </div>
+    </div>
+
+    <div class="result-line">
+      <p id="result-count" aria-live="polite"></p>
+      <p class="hint">Karta tıkla → kurulum ve detay</p>
+    </div>
+
+    <div class="grid" id="grid"></div>
+    <button class="load-more" id="load-more" type="button" hidden>Daha fazla göster</button>
+    <div class="empty" id="empty" hidden>
+      <p>Bu filtrelerle paket bulunamadı.</p>
+      <button class="reset" id="empty-reset" type="button">Filtreleri temizle</button>
+    </div>
+  </main>
+
+  <section class="wrap howto" id="nasil">
+    <h2>Nasıl kullanılır?</h2>
+    <div class="howto-grid">
+      <article>
+        <span class="step">01</span>
+        <h3>Seç</h3>
+        <p>Kategori ve framework'e göre daralt. Görünüm değil, ihtiyaç odaklı seç: headless mı, hazır tema mı?</p>
+      </article>
+      <article>
+        <span class="step">02</span>
+        <h3>Kopyala</h3>
+        <p>Karttaki kurulum komutunu al. Kopyala-yapıştır kitlerinde bileşeni doğrudan projeye taşı.</p>
+      </article>
+      <article>
+        <span class="step">03</span>
+        <h3>Agent'a ver</h3>
+        <p>Bu katalog aynı zamanda bir agent skill: <code>hikarus-uipack</code> ile agent uygun paketi kendisi arar.</p>
+      </article>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Hikarus UIPack — yerel, tek dosyalık katalog. Veri: <code>data/*.json</code> · tüm kayıtlar ücretsiz; 11'i özel lisanslı</p>
+      <p class="muted">Seçki elle doğrulanır; “npm taraması” kayıtları registry'den otomatik gelir, bireysel incelenmemiştir.</p>
+    </div>
+  </footer>
+
+  <dialog id="detail" class="detail">
+    <button class="close" id="close-detail" type="button" aria-label="Kapat">×</button>
+    <div id="detail-body"></div>
+  </dialog>
+
+  <script src="data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

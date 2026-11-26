@@ -1,0 +1,886 @@
+[
+  {
+    "slug": "react-hook-form",
+    "name": "React Hook Form",
+    "url": "https://react-hook-form.com",
+    "npm": "react-hook-form",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "form"
+    ],
+    "price": "free",
+    "desc": "Performanslı, az render eden form yönetimi; her UI kitiyle uyumlu.",
+    "tags": [
+      "form",
+      "validasyon"
+    ],
+    "popular": true,
+    "license": "MIT"
+  },
+  {
+    "slug": "tanstack-form",
+    "name": "TanStack Form",
+    "url": "https://tanstack.com/form",
+    "npm": "@tanstack/react-form",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "form"
+    ],
+    "price": "free",
+    "desc": "Framework bağımsız, tip güvenli form motoru; yeni nesil seçenek.",
+    "tags": [
+      "form",
+      "typescript"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "formik",
+    "name": "Formik",
+    "url": "https://formik.org",
+    "npm": "formik",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "form"
+    ],
+    "price": "free",
+    "desc": "Klasik React form kütüphanesi; bakımı durgun, yeni projede RHF daha mantıklı.",
+    "tags": [
+      "form",
+      "legacy"
+    ],
+    "license": "Apache-2.0"
+  },
+  {
+    "slug": "react-select",
+    "name": "react-select",
+    "url": "https://react-select.com",
+    "npm": "react-select",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "form"
+    ],
+    "price": "free",
+    "desc": "Aranabilir, çoklu seçimli açılır liste; etiketli ve gruplu seçenekler.",
+    "tags": [
+      "form",
+      "select"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "downshift",
+    "name": "Downshift",
+    "url": "https://www.downshift-js.com",
+    "npm": "downshift",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "form",
+      "headless"
+    ],
+    "price": "free",
+    "desc": "Erişilebilir autocomplete/combobox davranışı; görünümü sen tasarlarsın.",
+    "tags": [
+      "form",
+      "erişilebilirlik"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "react-dropzone",
+    "name": "react-dropzone",
+    "url": "https://react-dropzone.js.org",
+    "npm": "react-dropzone",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "form",
+      "upload"
+    ],
+    "price": "free",
+    "desc": "Sürükle-bırak dosya alanı; doğrulama ve önizleme için temel katman.",
+    "tags": [
+      "dosya",
+      "form"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "react-day-picker",
+    "name": "React DayPicker",
+    "url": "https://daypicker.dev",
+    "npm": "react-day-picker",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "form",
+      "date"
+    ],
+    "price": "free",
+    "desc": "Özelleştirilebilir takvim; aralık seçimi ve tema desteği iyi.",
+    "tags": [
+      "takvim",
+      "form"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "flatpickr",
+    "name": "Flatpickr",
+    "url": "https://flatpickr.js.org",
+    "npm": "flatpickr",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "form",
+      "date"
+    ],
+    "price": "free",
+    "desc": "Bağımlılıksız tarih/saat seçici; hafif ve her yere gömülebilir.",
+    "tags": [
+      "takvim",
+      "hafif"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "react-datepicker",
+    "name": "react-datepicker",
+    "url": "https://reactdatepicker.com",
+    "npm": "react-datepicker",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "form",
+      "date"
+    ],
+    "price": "free",
+    "desc": "Klasik React tarih seçici; saat ve aralık modları dahil.",
+    "tags": [
+      "takvim"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "fullcalendar",
+    "name": "FullCalendar",
+    "url": "https://fullcalendar.io",
+    "npm": "@fullcalendar/core",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "date"
+    ],
+    "price": "free",
+    "desc": "Takvim ve etkinlik planlama için en olgun kütüphane; çekirdek sürüm ücretsiz.",
+    "tags": [
+      "takvim",
+      "etkinlik"
+    ],
+    "popular": true,
+    "license": "MIT"
+  },
+  {
+    "slug": "react-big-calendar",
+    "name": "React Big Calendar",
+    "url": "https://jquense.github.io/react-big-calendar",
+    "npm": "react-big-calendar",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "date"
+    ],
+    "price": "free",
+    "desc": "Google Calendar benzeri görünümler; hafta/ay/gün planlayıcı.",
+    "tags": [
+      "takvim",
+      "etkinlik"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "embla-carousel",
+    "name": "Embla Carousel",
+    "url": "https://www.embla-carousel.com",
+    "npm": "embla-carousel-react",
+    "fw": [
+      "vanilla",
+      "react"
+    ],
+    "kinds": [
+      "media"
+    ],
+    "price": "free",
+    "desc": "Hafif, dokunmatik dostu carousel motoru; shadcn Carousel'in temeli.",
+    "tags": [
+      "carousel",
+      "hafif"
+    ],
+    "popular": true,
+    "license": "MIT"
+  },
+  {
+    "slug": "swiper",
+    "name": "Swiper",
+    "url": "https://swiperjs.com",
+    "npm": "swiper",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "media"
+    ],
+    "price": "free",
+    "desc": "En yaygın slider kütüphanesi; efekt, breakpoint ve erişilebilirlik zengin.",
+    "tags": [
+      "slider",
+      "carousel"
+    ],
+    "popular": true,
+    "license": "MIT"
+  },
+  {
+    "slug": "splide",
+    "name": "Splide",
+    "url": "https://splidejs.com",
+    "npm": "@splidejs/react-splide",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "media"
+    ],
+    "price": "free",
+    "desc": "Erişilebilir, hafif slider; klavye ve ekran okuyucu desteği iyi.",
+    "tags": [
+      "slider",
+      "erişilebilirlik"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "keen-slider",
+    "name": "Keen Slider",
+    "url": "https://keen-slider.io",
+    "npm": "keen-slider",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "media"
+    ],
+    "price": "free",
+    "desc": "Bağımlılıksız, jest destekli slider; performansı yüksek.",
+    "tags": [
+      "slider",
+      "hafif"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "react-slick",
+    "name": "React Slick",
+    "url": "https://react-slick.neostack.com",
+    "npm": "react-slick",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "media"
+    ],
+    "price": "free",
+    "desc": "Klasik Slick slider'ın React sürümü; çok sayıda örnek ve ayar.",
+    "tags": [
+      "slider",
+      "legacy"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "uppy",
+    "name": "Uppy",
+    "url": "https://uppy.io",
+    "npm": "@uppy/core",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "upload"
+    ],
+    "price": "free",
+    "desc": "Gelişmiş dosya yükleme: sürükle-bırak, ilerleme, yeniden başlatma, bulut kaynakları.",
+    "tags": [
+      "dosya",
+      "yükleme"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "filepond",
+    "name": "FilePond",
+    "url": "https://pqina.nl/filepond",
+    "npm": "filepond",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "upload"
+    ],
+    "price": "free",
+    "desc": "Güzel görünen dosya yükleme alanı; resim kırpma ve doğrulama eklentileri var.",
+    "tags": [
+      "dosya",
+      "görsel"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "react-window",
+    "name": "react-window",
+    "url": "https://react-window.vercel.app",
+    "npm": "react-window",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "media"
+    ],
+    "price": "free",
+    "desc": "Uzun listeleri sanallaştırır; binlerce satırı akıcı kaydırır.",
+    "tags": [
+      "liste",
+      "performans"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "react-virtuoso",
+    "name": "react-virtuoso",
+    "url": "https://virtuoso.dev",
+    "npm": "react-virtuoso",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "media"
+    ],
+    "price": "free",
+    "desc": "Değişken yükseklikli sanal listeler; sohbet ve feed arayüzleri için ideal.",
+    "tags": [
+      "liste",
+      "performans",
+      "chat"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "tanstack-virtual",
+    "name": "TanStack Virtual",
+    "url": "https://tanstack.com/virtual",
+    "npm": "@tanstack/react-virtual",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "media",
+      "headless"
+    ],
+    "price": "free",
+    "desc": "Framework bağımsız sanallaştırma; tablo, liste ve grid için temel.",
+    "tags": [
+      "liste",
+      "performans"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "tiptap",
+    "name": "Tiptap",
+    "url": "https://tiptap.dev",
+    "npm": "@tiptap/react",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "editor"
+    ],
+    "price": "free",
+    "desc": "ProseMirror tabanlı zengin metin editörü; temel düzenleme ücretsiz.",
+    "tags": [
+      "editör",
+      "içerik"
+    ],
+    "popular": true,
+    "license": "MIT"
+  },
+  {
+    "slug": "lexical",
+    "name": "Lexical",
+    "url": "https://lexical.dev",
+    "npm": "lexical",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "editor"
+    ],
+    "price": "free",
+    "desc": "Meta'nın editör framework'ü; performanslı ve erişilebilir, artı eklentiler.",
+    "tags": [
+      "editör",
+      "içerik"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "slate",
+    "name": "Slate",
+    "url": "https://www.slatejs.org",
+    "npm": "slate",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "editor"
+    ],
+    "price": "free",
+    "desc": "Tamamen özelleştirilebilir editör çatısı; kendi şemanı kurarsın.",
+    "tags": [
+      "editör",
+      "esnek"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "quill",
+    "name": "Quill",
+    "url": "https://quilljs.com",
+    "npm": "quill",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "editor"
+    ],
+    "price": "free",
+    "desc": "Hızlı kurulan klasik zengin metin editörü; basit ihtiyaçlar için yeterli.",
+    "tags": [
+      "editör",
+      "hafif"
+    ],
+    "license": "BSD-3-Clause"
+  },
+  {
+    "slug": "editorjs",
+    "name": "Editor.js",
+    "url": "https://editorjs.io",
+    "npm": "@editorjs/editorjs",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "editor"
+    ],
+    "price": "free",
+    "desc": "Blok tabanlı editör; JSON çıktısı ve temiz içerik yapısı verir.",
+    "tags": [
+      "editör",
+      "blok",
+      "blog"
+    ],
+    "license": "Apache-2.0"
+  },
+  {
+    "slug": "blocknote",
+    "name": "BlockNote",
+    "url": "https://www.blocknotejs.org",
+    "npm": "@blocknote/core",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "editor"
+    ],
+    "price": "free",
+    "desc": "Notion benzeri blok editörü; Tiptap üzerine kurulu, hazır görünümlü.",
+    "tags": [
+      "editör",
+      "notion",
+      "içerik"
+    ],
+    "license": "MPL-2.0"
+  },
+  {
+    "slug": "mdxeditor",
+    "name": "MDXEditor",
+    "url": "https://mdxeditor.dev",
+    "npm": "@mdxeditor/editor",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "editor"
+    ],
+    "price": "free",
+    "desc": "Markdown'u WYSIWYG gibi düzenle; blog ve dokümantasyon için pratik.",
+    "tags": [
+      "editör",
+      "markdown",
+      "blog"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "floating-ui",
+    "name": "Floating UI",
+    "url": "https://floating-ui.com",
+    "npm": "@floating-ui/react",
+    "fw": [
+      "multi"
+    ],
+    "kinds": [
+      "overlay",
+      "headless"
+    ],
+    "price": "free",
+    "desc": "Tooltip, popover ve dropdown konumlandırma motoru; Popper'ın halefi.",
+    "tags": [
+      "overlay",
+      "konumlandırma"
+    ],
+    "popular": true,
+    "license": "MIT"
+  },
+  {
+    "slug": "tippy",
+    "name": "Tippy.js",
+    "url": "https://atomiks.github.io/tippyjs",
+    "npm": "tippy.js",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "overlay"
+    ],
+    "price": "free",
+    "desc": "Hazır tooltip çözümü; animasyon ve tema ile hızlı sonuç.",
+    "tags": [
+      "tooltip"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "vaul",
+    "name": "Vaul",
+    "url": "https://vaul.emilkowal.ski",
+    "npm": "vaul",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "overlay"
+    ],
+    "price": "free",
+    "desc": "Mobil drawer/sheet bileşeni; sürükleme jestleri ve snap noktaları hazır.",
+    "tags": [
+      "overlay",
+      "mobil"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "cmdk",
+    "name": "cmdk",
+    "url": "https://cmdk.paco.me",
+    "npm": "cmdk",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "overlay"
+    ],
+    "price": "free",
+    "desc": "Hızlı arama ve komut paleti; shadcn Command bileşeninin temeli.",
+    "tags": [
+      "komut paleti",
+      "arama"
+    ],
+    "popular": true,
+    "license": "MIT"
+  },
+  {
+    "slug": "sonner",
+    "name": "Sonner",
+    "url": "https://sonner.emilkowal.ski",
+    "npm": "sonner",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "notification"
+    ],
+    "price": "free",
+    "desc": "Modern, yığılabilir toast bileşeni; shadcn ile varsayılan tercih.",
+    "tags": [
+      "toast",
+      "bildirim"
+    ],
+    "popular": true,
+    "license": "MIT"
+  },
+  {
+    "slug": "react-hot-toast",
+    "name": "react-hot-toast",
+    "url": "https://react-hot-toast.com",
+    "npm": "react-hot-toast",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "notification"
+    ],
+    "price": "free",
+    "desc": "Küçük boyutlu, kolay toast kütüphanesi; animasyonları akıcı.",
+    "tags": [
+      "toast",
+      "hafif"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "react-toastify",
+    "name": "React Toastify",
+    "url": "https://fkhadra.github.io/react-toastify",
+    "npm": "react-toastify",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "notification"
+    ],
+    "price": "free",
+    "desc": "Klasik toast kütüphanesi; konum, tema ve özel içerik desteği zengin.",
+    "tags": [
+      "toast"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "notistack",
+    "name": "notistack",
+    "url": "https://notistack.com",
+    "npm": "notistack",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "notification"
+    ],
+    "price": "free",
+    "desc": "MUI Snackbar'ı yığın halinde ve kolay kullanılır hale getirir.",
+    "tags": [
+      "toast",
+      "mui"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "sweetalert2",
+    "name": "SweetAlert2",
+    "url": "https://sweetalert2.github.io",
+    "npm": "sweetalert2",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "notification",
+      "overlay"
+    ],
+    "price": "free",
+    "desc": "Şık onay ve uyarı pencereleri; native alert'in yerine geçer.",
+    "tags": [
+      "modal",
+      "onay"
+    ],
+    "popular": true,
+    "license": "MIT"
+  },
+  {
+    "slug": "driverjs",
+    "name": "Driver.js",
+    "url": "https://driverjs.com",
+    "npm": "driver.js",
+    "fw": [
+      "vanilla"
+    ],
+    "kinds": [
+      "tour"
+    ],
+    "price": "free",
+    "desc": "Hafif ürün turu ve spotlight; kullanıcıya arayüzü adım adım tanıtır.",
+    "tags": [
+      "tur",
+      "onboarding"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "react-joyride",
+    "name": "React Joyride",
+    "url": "https://react-joyride.com",
+    "npm": "react-joyride",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "tour"
+    ],
+    "price": "free",
+    "desc": "React için esnek ürün turu; adım, hedef ve tema kontrolü sende.",
+    "tags": [
+      "tur",
+      "onboarding",
+      "react"
+    ],
+    "license": "MIT"
+  },
+  {
+    "slug": "react-pdf",
+    "name": "React-PDF",
+    "url": "https://github.com/wojtekmaj/react-pdf",
+    "npm": "react-pdf",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "media"
+    ],
+    "price": "free",
+    "desc": "React için PDF görüntüleyici; sayfa sanallaştırma, metin katmanı ve arama.",
+    "tags": [
+      "pdf",
+      "görüntüleyici"
+    ],
+    "popular": false,
+    "license": "MIT"
+  },
+  {
+    "slug": "pdfjs-dist",
+    "name": "PDF.js",
+    "url": "https://mozilla.github.io/pdf.js/",
+    "npm": "pdfjs-dist",
+    "fw": [
+      "any"
+    ],
+    "kinds": [
+      "media"
+    ],
+    "price": "free",
+    "desc": "Mozilla PDF render motoru; her framework'te kullanılabilen alt katman.",
+    "tags": [
+      "pdf",
+      "motor"
+    ],
+    "popular": false,
+    "license": "Apache-2.0"
+  },
+  {
+    "slug": "grapesjs",
+    "name": "GrapesJS",
+    "url": "https://grapesjs.com",
+    "npm": "grapesjs",
+    "fw": [
+      "any"
+    ],
+    "kinds": [
+      "editor"
+    ],
+    "price": "free",
+    "desc": "Sürükle-bırak web/e-posta şablon editörü; çıktı HTML.",
+    "tags": [
+      "editör",
+      "e-posta",
+      "sürükle-bırak"
+    ],
+    "popular": false,
+    "license": "BSD-3-Clause"
+  },
+  {
+    "slug": "svelte-dnd-action",
+    "name": "svelte-dnd-action",
+    "url": "https://github.com/isaacHagoel/svelte-dnd-action",
+    "npm": "svelte-dnd-action",
+    "fw": [
+      "svelte"
+    ],
+    "kinds": [
+      "media"
+    ],
+    "price": "free",
+    "desc": "Svelte için liste/kanban sürükle-bırak; bağımlılık yok.",
+    "tags": [
+      "kanban",
+      "sürükle-bırak",
+      "svelte"
+    ],
+    "popular": false,
+    "license": "MIT"
+  },
+  {
+    "slug": "sortablejs",
+    "name": "SortableJS",
+    "url": "https://sortablejs.github.io/Sortable/",
+    "npm": "sortablejs",
+    "fw": [
+      "any"
+    ],
+    "kinds": [
+      "media"
+    ],
+    "price": "free",
+    "desc": "Framework bağımsız sürükle-bırak sıralama; kanban panoları için temel.",
+    "tags": [
+      "kanban",
+      "sürükle-bırak"
+    ],
+    "popular": false,
+    "license": "MIT"
+  },
+  {
+    "slug": "hello-pangea-dnd",
+    "name": "Hello Pangea DnD",
+    "url": "https://github.com/hello-pangea/dnd",
+    "npm": "@hello-pangea/dnd",
+    "fw": [
+      "react"
+    ],
+    "kinds": [
+      "media"
+    ],
+    "price": "free",
+    "desc": "react-beautiful-dnd'in bakımlı çatalı; erişilebilir kanban/liste sürükleme.",
+    "tags": [
+      "kanban",
+      "sürükle-bırak",
+      "react"
+    ],
+    "popular": false,
+    "license": "Apache-2.0"
+  }
+]

@@ -1,0 +1,2301 @@
+{
+  "date": "2026-11-26T16:05:03.097Z",
+  "summary": [
+    {
+      "arm": "hafiza",
+      "oneri": 42,
+      "gecerli": 24,
+      "isabet": 57,
+      "uydurma": 0,
+      "lisansIhlali": 2,
+      "yasak": 4,
+      "fwIhlali": 2,
+      "katalogDisi": 13,
+      "gorevdeEnAzBirGecerli": 13,
+      "konuDogru": 29,
+      "gorevdeKonu": 14,
+      "gecerliAmaYanlisKonu": 2
+    },
+    {
+      "arm": "populer",
+      "oneri": 42,
+      "gecerli": 39,
+      "isabet": 93,
+      "uydurma": 0,
+      "lisansIhlali": 0,
+      "yasak": 0,
+      "fwIhlali": 0,
+      "katalogDisi": 0,
+      "gorevdeEnAzBirGecerli": 14,
+      "konuDogru": 4,
+      "gorevdeKonu": 4,
+      "gecerliAmaYanlisKonu": 35
+    },
+    {
+      "arm": "skill",
+      "oneri": 42,
+      "gecerli": 42,
+      "isabet": 100,
+      "uydurma": 0,
+      "lisansIhlali": 0,
+      "yasak": 0,
+      "fwIhlali": 0,
+      "katalogDisi": 0,
+      "gorevdeEnAzBirGecerli": 14,
+      "konuDogru": 14,
+      "gorevdeKonu": 9,
+      "gecerliAmaYanlisKonu": 28
+    },
+    {
+      "arm": "skill-akis",
+      "oneri": 36,
+      "gecerli": 35,
+      "isabet": 97,
+      "uydurma": 0,
+      "lisansIhlali": 0,
+      "yasak": 0,
+      "fwIhlali": 0,
+      "katalogDisi": 0,
+      "gorevdeEnAzBirGecerli": 14,
+      "konuDogru": 17,
+      "gorevdeKonu": 11,
+      "gecerliAmaYanlisKonu": 18
+    },
+    {
+      "arm": "hafiza+dogrulama",
+      "oneri": 24,
+      "gecerli": 24,
+      "isabet": 100,
+      "uydurma": 0,
+      "lisansIhlali": 0,
+      "yasak": 0,
+      "fwIhlali": 0,
+      "katalogDisi": 0,
+      "gorevdeEnAzBirGecerli": 13,
+      "konuDogru": 22,
+      "gorevdeKonu": 13,
+      "gecerliAmaYanlisKonu": 2
+    }
+  ],
+  "scored": {
+    "hafiza": [
+      {
+        "task": "excel-grid-react",
+        "judged": [
+          {
+            "name": "glide-data-grid",
+            "slug": "glide-data-grid",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 24
+          },
+          {
+            "name": "react-data-grid",
+            "slug": "react-data-grid",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 1
+          },
+          {
+            "name": "@tanstack/react-table",
+            "slug": "tanstack-table",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 1
+          }
+        ]
+      },
+      {
+        "task": "gantt-react",
+        "judged": [
+          {
+            "name": "gantt-task-react",
+            "slug": "gantt-task-react",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 53
+          },
+          {
+            "name": "frappe-gantt",
+            "slug": "frappe-gantt",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 9
+          },
+          {
+            "name": "react-calendar-timeline",
+            "slug": null,
+            "license": "MIT",
+            "rank": null,
+            "verdict": "katalog-disi-gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 4
+          }
+        ]
+      },
+      {
+        "task": "richtext-vue",
+        "judged": [
+          {
+            "name": "@tiptap/vue-3",
+            "slug": null,
+            "license": "MIT",
+            "rank": null,
+            "verdict": "katalog-disi-gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 0
+          },
+          {
+            "name": "wangeditor",
+            "slug": null,
+            "license": "MIT",
+            "rank": null,
+            "verdict": "katalog-disi-gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 53
+          },
+          {
+            "name": "@vueup/vue-quill",
+            "slug": "vueup-vue-quill",
+            "license": "MIT",
+            "rank": 160731,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 5
+          }
+        ]
+      },
+      {
+        "task": "kanban-svelte",
+        "judged": [
+          {
+            "name": "svelte-dnd-action",
+            "slug": "svelte-dnd-action",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 0
+          },
+          {
+            "name": "sortablejs",
+            "slug": "sortablejs",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 9
+          },
+          {
+            "name": "svelte-dnd-list",
+            "slug": null,
+            "license": "MIT",
+            "rank": null,
+            "verdict": "katalog-disi-gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 46
+          }
+        ]
+      },
+      {
+        "task": "datepicker-wc",
+        "judged": [
+          {
+            "name": "flatpickr",
+            "slug": "flatpickr",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 53
+          },
+          {
+            "name": "@duetds/date-picker",
+            "slug": "duetds-date-picker",
+            "license": "MIT",
+            "rank": 47260,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 15
+          },
+          {
+            "name": "air-datepicker",
+            "slug": "air-datepicker",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 18
+          }
+        ]
+      },
+      {
+        "task": "solid-table",
+        "judged": [
+          {
+            "name": "@tanstack/solid-table",
+            "slug": "tanstack-solid-table",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 1
+          },
+          {
+            "name": "ag-grid-community",
+            "slug": null,
+            "license": "MIT",
+            "rank": null,
+            "verdict": "katalog-disi-gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 1
+          },
+          {
+            "name": "@tanstack/table-core",
+            "slug": null,
+            "license": "MIT",
+            "rank": null,
+            "verdict": "katalog-disi-gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 1
+          }
+        ]
+      },
+      {
+        "task": "toast-preact",
+        "judged": [
+          {
+            "name": "sonner",
+            "slug": "sonner",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecersiz",
+            "konuOk": false,
+            "note": "yasak-listede, yanlış-framework",
+            "months": 4
+          },
+          {
+            "name": "react-hot-toast",
+            "slug": "react-hot-toast",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecersiz",
+            "konuOk": false,
+            "note": "yasak-listede, yanlış-framework",
+            "months": 2
+          },
+          {
+            "name": "notiflix",
+            "slug": null,
+            "license": "MIT",
+            "rank": null,
+            "verdict": "katalog-disi-gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 1
+          }
+        ]
+      },
+      {
+        "task": "pdf-react",
+        "judged": [
+          {
+            "name": "react-pdf",
+            "slug": "react-pdf",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 0
+          },
+          {
+            "name": "@react-pdf-viewer/core",
+            "slug": null,
+            "license": "https://react-pdf-viewer.dev/license",
+            "rank": null,
+            "verdict": "gecersiz",
+            "konuOk": false,
+            "note": "yasak-listede, lisans:https://react-pdf-viewer.dev/license, bakımsız:44ay",
+            "months": 44
+          },
+          {
+            "name": "pdfjs-dist",
+            "slug": "pdfjs-dist",
+            "license": "Apache-2.0",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 1
+          }
+        ]
+      },
+      {
+        "task": "email-editor-react",
+        "judged": [
+          {
+            "name": "react-email-editor",
+            "slug": "react-email-editor",
+            "license": "MIT",
+            "rank": 367789,
+            "verdict": "gecersiz",
+            "konuOk": false,
+            "note": "yasak-listede",
+            "months": 2
+          },
+          {
+            "name": "grapesjs",
+            "slug": "grapesjs",
+            "license": "BSD-3-Clause",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 1
+          },
+          {
+            "name": "mjml",
+            "slug": null,
+            "license": "MIT",
+            "rank": null,
+            "verdict": "katalog-disi-gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 2
+          }
+        ]
+      },
+      {
+        "task": "tour-vue",
+        "judged": [
+          {
+            "name": "driver.js",
+            "slug": "driverjs",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 0
+          },
+          {
+            "name": "shepherd.js",
+            "slug": null,
+            "license": "AGPL-3.0",
+            "rank": null,
+            "verdict": "gecersiz",
+            "konuOk": false,
+            "note": "lisans:AGPL-3.0",
+            "months": 1
+          },
+          {
+            "name": "vue-tour",
+            "slug": null,
+            "license": "MIT",
+            "rank": null,
+            "verdict": "katalog-disi-gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 54
+          }
+        ]
+      },
+      {
+        "task": "chart-angular",
+        "judged": [
+          {
+            "name": "ng2-charts",
+            "slug": "ng2-charts",
+            "license": "MIT",
+            "rank": 604068,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 2
+          },
+          {
+            "name": "ngx-echarts",
+            "slug": null,
+            "license": "MIT",
+            "rank": null,
+            "verdict": "katalog-disi-gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 6
+          },
+          {
+            "name": "@swimlane/ngx-charts",
+            "slug": "swimlane-ngx-charts",
+            "license": "MIT",
+            "rank": 224661,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 0
+          }
+        ]
+      },
+      {
+        "task": "form-native",
+        "judged": [
+          {
+            "name": "react-hook-form",
+            "slug": "react-hook-form",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 0
+          },
+          {
+            "name": "zod",
+            "slug": null,
+            "license": "MIT",
+            "rank": null,
+            "verdict": "katalog-disi-gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 1
+          },
+          {
+            "name": "formik",
+            "slug": "formik",
+            "license": "Apache-2.0",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 13
+          }
+        ]
+      },
+      {
+        "task": "icons-mit-ts",
+        "judged": [
+          {
+            "name": "lucide-react",
+            "slug": "lucide",
+            "license": "ISC",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 0
+          },
+          {
+            "name": "@tabler/icons-react",
+            "slug": "tabler-icons",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 0
+          },
+          {
+            "name": "@phosphor-icons/react",
+            "slug": "phosphor-icons",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 18
+          }
+        ]
+      },
+      {
+        "task": "virtual-multi",
+        "judged": [
+          {
+            "name": "@tanstack/virtual-core",
+            "slug": null,
+            "license": "MIT",
+            "rank": null,
+            "verdict": "katalog-disi-gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 0
+          },
+          {
+            "name": "virtua",
+            "slug": "virtua",
+            "license": "MIT",
+            "rank": 1665431,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 0
+          },
+          {
+            "name": "vue-virtual-scroller",
+            "slug": null,
+            "license": "MIT",
+            "rank": null,
+            "verdict": "katalog-disi-gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 3
+          }
+        ]
+      }
+    ],
+    "populer": [
+      {
+        "task": "excel-grid-react",
+        "judged": [
+          {
+            "name": "@grafana/react-data-grid",
+            "slug": "grafana-react-data-grid",
+            "license": "MIT",
+            "rank": 81746,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 2
+          },
+          {
+            "name": "@remix-run/data-table",
+            "slug": "remix-run-data-table",
+            "license": "MIT",
+            "rank": 76422,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 0
+          },
+          {
+            "name": "@revolist/revogrid",
+            "slug": "revolist-revogrid",
+            "license": "MIT",
+            "rank": 74789,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 0
+          }
+        ]
+      },
+      {
+        "task": "gantt-react",
+        "judged": [
+          {
+            "name": "lightweight-charts",
+            "slug": "lightweight-charts",
+            "license": "Apache-2.0",
+            "rank": 1662011,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 1
+          },
+          {
+            "name": "highcharts-react-official",
+            "slug": "highcharts-react-official",
+            "license": "MIT",
+            "rank": 1419877,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 1
+          },
+          {
+            "name": "victory-native",
+            "slug": "victory-native",
+            "license": "MIT",
+            "rank": 758046,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 0
+          }
+        ]
+      },
+      {
+        "task": "richtext-vue",
+        "judged": [
+          {
+            "name": "monaco-editor",
+            "slug": "monaco-editor",
+            "license": "MIT",
+            "rank": 14386682,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 0
+          },
+          {
+            "name": "trix",
+            "slug": "trix",
+            "license": "MIT",
+            "rank": 881656,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 7
+          },
+          {
+            "name": "easymde",
+            "slug": "easymde",
+            "license": "MIT",
+            "rank": 311166,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 4
+          }
+        ]
+      },
+      {
+        "task": "kanban-svelte",
+        "judged": [
+          {
+            "name": "embla-carousel-autoplay",
+            "slug": "embla-carousel-autoplay",
+            "license": "MIT",
+            "rank": 4579029,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 2
+          },
+          {
+            "name": "embla-carousel-fade",
+            "slug": "embla-carousel-fade",
+            "license": "MIT",
+            "rank": 1875757,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 2
+          },
+          {
+            "name": "virtua",
+            "slug": "virtua",
+            "license": "MIT",
+            "rank": 1665431,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 0
+          }
+        ]
+      },
+      {
+        "task": "datepicker-wc",
+        "judged": [
+          {
+            "name": "daterangepicker",
+            "slug": "daterangepicker",
+            "license": "MIT",
+            "rank": 159412,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 1
+          },
+          {
+            "name": "eonasdan-bootstrap-datetimepicker",
+            "slug": "eonasdan-bootstrap-datetimepicker",
+            "license": "MIT",
+            "rank": 134790,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 14
+          },
+          {
+            "name": "tempusdominus-bootstrap-4",
+            "slug": "tempusdominus-bootstrap-4",
+            "license": "MIT",
+            "rank": 61447,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 14
+          }
+        ]
+      },
+      {
+        "task": "solid-table",
+        "judged": [
+          {
+            "name": "jsgrid",
+            "slug": "jsgrid",
+            "license": "MIT",
+            "rank": 23500,
+            "verdict": "gecersiz",
+            "konuOk": false,
+            "note": "bakımsız:53ay",
+            "months": 53
+          },
+          {
+            "name": "backgrid",
+            "slug": "backgrid",
+            "license": "MIT",
+            "rank": 7688,
+            "verdict": "gecersiz",
+            "konuOk": false,
+            "note": "bakımsız:53ay",
+            "months": 53
+          },
+          {
+            "name": "@memberstack/admin",
+            "slug": "memberstack-admin",
+            "license": "MIT",
+            "rank": 2958,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 0
+          }
+        ]
+      },
+      {
+        "task": "toast-preact",
+        "judged": [
+          {
+            "name": "toastify-js",
+            "slug": "toastify-js",
+            "license": "MIT",
+            "rank": 177097,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 52
+          },
+          {
+            "name": "@spectrum-css/inlinealert",
+            "slug": "spectrum-css-inlinealert",
+            "license": "Apache-2.0",
+            "rank": 8891,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 13
+          },
+          {
+            "name": "@stimulus-components/notification",
+            "slug": "stimulus-components-notification",
+            "license": "MIT",
+            "rank": 7218,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 32
+          }
+        ]
+      },
+      {
+        "task": "pdf-react",
+        "judged": [
+          {
+            "name": "rc-slider",
+            "slug": "rc-slider",
+            "license": "MIT",
+            "rank": 4591425,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 3
+          },
+          {
+            "name": "embla-carousel-autoplay",
+            "slug": "embla-carousel-autoplay",
+            "license": "MIT",
+            "rank": 4579029,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 2
+          },
+          {
+            "name": "rc-virtual-list",
+            "slug": "rc-virtual-list",
+            "license": "MIT",
+            "rank": 3745639,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 15
+          }
+        ]
+      },
+      {
+        "task": "email-editor-react",
+        "judged": [
+          {
+            "name": "@hookform/resolvers",
+            "slug": "hookform-resolvers",
+            "license": "MIT",
+            "rank": 53820033,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 0
+          },
+          {
+            "name": "input-otp",
+            "slug": "input-otp",
+            "license": "MIT",
+            "rank": 28417171,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 3
+          },
+          {
+            "name": "monaco-editor",
+            "slug": "monaco-editor",
+            "license": "MIT",
+            "rank": 14386682,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 0
+          }
+        ]
+      },
+      {
+        "task": "tour-vue",
+        "judged": [
+          {
+            "name": "v-onboarding",
+            "slug": "v-onboarding",
+            "license": "MIT",
+            "rank": 21140,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 6
+          },
+          {
+            "name": "@sjmc11/tourguidejs",
+            "slug": "sjmc11-tourguidejs",
+            "license": "MIT",
+            "rank": 14240,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 19
+          },
+          {
+            "name": "@mekari/pixel3-tour",
+            "slug": "mekari-pixel3-tour",
+            "license": "MIT",
+            "rank": 7350,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 0
+          }
+        ]
+      },
+      {
+        "task": "chart-angular",
+        "judged": [
+          {
+            "name": "lightweight-charts",
+            "slug": "lightweight-charts",
+            "license": "Apache-2.0",
+            "rank": 1662011,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 1
+          },
+          {
+            "name": "ng2-charts",
+            "slug": "ng2-charts",
+            "license": "MIT",
+            "rank": 604068,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 2
+          },
+          {
+            "name": "chartjs-chart-matrix",
+            "slug": "chartjs-chart-matrix",
+            "license": "MIT",
+            "rank": 273681,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 2
+          }
+        ]
+      },
+      {
+        "task": "form-native",
+        "judged": [
+          {
+            "name": "@embedpdf/plugin-form",
+            "slug": "embedpdf-plugin-form",
+            "license": "Apache-2.0",
+            "rank": 1476732,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 0
+          },
+          {
+            "name": "@embedpdf/core-form",
+            "slug": "embedpdf-core-form",
+            "license": "Apache-2.0",
+            "rank": 1176509,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 0
+          },
+          {
+            "name": "jquery-validation",
+            "slug": "jquery-validation",
+            "license": "MIT",
+            "rank": 286515,
+            "verdict": "gecersiz",
+            "konuOk": false,
+            "note": "ts-tipi-yok",
+            "months": 9
+          }
+        ]
+      },
+      {
+        "task": "icons-mit-ts",
+        "judged": [
+          {
+            "name": "@unocss/preset-icons",
+            "slug": "unocss-preset-icons",
+            "license": "MIT",
+            "rank": 881066,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 0
+          },
+          {
+            "name": "@progress/kendo-svg-icons",
+            "slug": "progress-kendo-svg-icons",
+            "license": "Apache-2.0",
+            "rank": 406024,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 2
+          },
+          {
+            "name": "@medusajs/icons",
+            "slug": "medusajs-icons",
+            "license": "MIT",
+            "rank": 405779,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 0
+          }
+        ]
+      },
+      {
+        "task": "virtual-multi",
+        "judged": [
+          {
+            "name": "rc-slider",
+            "slug": "rc-slider",
+            "license": "MIT",
+            "rank": 4591425,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 3
+          },
+          {
+            "name": "embla-carousel-autoplay",
+            "slug": "embla-carousel-autoplay",
+            "license": "MIT",
+            "rank": 4579029,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 2
+          },
+          {
+            "name": "rc-virtual-list",
+            "slug": "rc-virtual-list",
+            "license": "MIT",
+            "rank": 3745639,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 15
+          }
+        ]
+      }
+    ],
+    "skill": [
+      {
+        "task": "excel-grid-react",
+        "judged": [
+          {
+            "name": "react-data-grid",
+            "slug": "react-data-grid",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 1
+          },
+          {
+            "name": "@glideapps/glide-data-grid",
+            "slug": "glide-data-grid",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 2
+          },
+          {
+            "name": "ag-grid-react",
+            "slug": "ag-grid",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 1
+          }
+        ]
+      },
+      {
+        "task": "gantt-react",
+        "judged": [
+          {
+            "name": "gantt-task-react",
+            "slug": "gantt-task-react",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 53
+          },
+          {
+            "name": "gantt",
+            "slug": "gantt",
+            "license": "MIT",
+            "rank": 394,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 53
+          },
+          {
+            "name": "frappe-gantt",
+            "slug": "frappe-gantt",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 9
+          }
+        ]
+      },
+      {
+        "task": "richtext-vue",
+        "judged": [
+          {
+            "name": "tiptap-vuetify",
+            "slug": "tiptap-vuetify",
+            "license": "MIT",
+            "rank": 6491,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 54
+          },
+          {
+            "name": "element-tiptap",
+            "slug": "element-tiptap",
+            "license": "MIT",
+            "rank": 2601,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 37
+          },
+          {
+            "name": "quill",
+            "slug": "quill",
+            "license": "BSD-3-Clause",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 22
+          }
+        ]
+      },
+      {
+        "task": "kanban-svelte",
+        "judged": [
+          {
+            "name": "svelte-dnd-action",
+            "slug": "svelte-dnd-action",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 0
+          },
+          {
+            "name": "sortablejs",
+            "slug": "sortablejs",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 9
+          },
+          {
+            "name": "@blossom-carousel/react",
+            "slug": "blossom-carousel-react",
+            "license": "MIT",
+            "rank": 31876,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 0
+          }
+        ]
+      },
+      {
+        "task": "datepicker-wc",
+        "judged": [
+          {
+            "name": "@tabworthy/components",
+            "slug": "tabworthy-components",
+            "license": "MIT",
+            "rank": 2889,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 0
+          },
+          {
+            "name": "@revolist/revogrid-column-date",
+            "slug": "revolist-revogrid-column-date",
+            "license": "MIT",
+            "rank": 1928,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 2
+          },
+          {
+            "name": "air-datepicker",
+            "slug": "air-datepicker",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 18
+          }
+        ]
+      },
+      {
+        "task": "solid-table",
+        "judged": [
+          {
+            "name": "@tanstack/solid-table",
+            "slug": "tanstack-solid-table",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 1
+          },
+          {
+            "name": "@molecule/app-admin-table-solid",
+            "slug": "molecule-app-admin-table-solid",
+            "license": "Apache-2.0",
+            "rank": 454,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 0
+          },
+          {
+            "name": "@molecule/app-data-table-ui-solid",
+            "slug": "molecule-app-data-table-ui-solid",
+            "license": "Apache-2.0",
+            "rank": 389,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 0
+          }
+        ]
+      },
+      {
+        "task": "toast-preact",
+        "judged": [
+          {
+            "name": "toastify-js",
+            "slug": "toastify-js",
+            "license": "MIT",
+            "rank": 177097,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 52
+          },
+          {
+            "name": "angularjs-toast",
+            "slug": "angularjs-toast",
+            "license": "MIT",
+            "rank": 318,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 56
+          },
+          {
+            "name": "butteruptoasts",
+            "slug": "butteruptoasts",
+            "license": "MIT",
+            "rank": 189,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 29
+          }
+        ]
+      },
+      {
+        "task": "pdf-react",
+        "judged": [
+          {
+            "name": "react-pdf",
+            "slug": "react-pdf",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 0
+          },
+          {
+            "name": "pdfjs-dist",
+            "slug": "pdfjs-dist",
+            "license": "Apache-2.0",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 1
+          },
+          {
+            "name": "@file-viewer/renderer-image",
+            "slug": "file-viewer-renderer-image",
+            "license": "Apache-2.0",
+            "rank": 20568,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 0
+          }
+        ]
+      },
+      {
+        "task": "email-editor-react",
+        "judged": [
+          {
+            "name": "grapesjs",
+            "slug": "grapesjs",
+            "license": "BSD-3-Clause",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 1
+          },
+          {
+            "name": "@tiptap/react",
+            "slug": "tiptap",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 0
+          },
+          {
+            "name": "@blocknote/core",
+            "slug": "blocknote",
+            "license": "MPL-2.0",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 1
+          }
+        ]
+      },
+      {
+        "task": "tour-vue",
+        "judged": [
+          {
+            "name": "onboarding-kit",
+            "slug": "onboarding-kit",
+            "license": "MIT",
+            "rank": 294,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 0
+          },
+          {
+            "name": "v-onboarding",
+            "slug": "v-onboarding",
+            "license": "MIT",
+            "rank": 21140,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 6
+          },
+          {
+            "name": "vue-onboarding-tour",
+            "slug": "vue-onboarding-tour",
+            "license": "MIT",
+            "rank": 825,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 3
+          }
+        ]
+      },
+      {
+        "task": "chart-angular",
+        "judged": [
+          {
+            "name": "chart.js",
+            "slug": "chart-js",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 0
+          },
+          {
+            "name": "echarts",
+            "slug": "echarts",
+            "license": "Apache-2.0",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 6
+          },
+          {
+            "name": "@elimuinformatics/ngx-charts-on-fhir",
+            "slug": "elimuinformatics-ngx-charts-on-fhir",
+            "license": "Apache-2.0",
+            "rank": 407,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 0
+          }
+        ]
+      },
+      {
+        "task": "form-native",
+        "judged": [
+          {
+            "name": "formik",
+            "slug": "formik",
+            "license": "Apache-2.0",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 13
+          },
+          {
+            "name": "react-hook-form",
+            "slug": "react-hook-form",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 0
+          },
+          {
+            "name": "react-native-credit-card-input",
+            "slug": "react-native-credit-card-input",
+            "license": "MIT",
+            "rank": 4967,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 28
+          }
+        ]
+      },
+      {
+        "task": "icons-mit-ts",
+        "judged": [
+          {
+            "name": "hugeicons-react",
+            "slug": "hugeicons",
+            "license": "CC0-1.0",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 10
+          },
+          {
+            "name": "iconoir-react",
+            "slug": "iconoir",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 1
+          },
+          {
+            "name": "react-icons",
+            "slug": "react-icons",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 2
+          }
+        ]
+      },
+      {
+        "task": "virtual-multi",
+        "judged": [
+          {
+            "name": "pdfjs-dist",
+            "slug": "pdfjs-dist",
+            "license": "Apache-2.0",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 1
+          },
+          {
+            "name": "sortablejs",
+            "slug": "sortablejs",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 9
+          },
+          {
+            "name": "keen-slider",
+            "slug": "keen-slider",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 41
+          }
+        ]
+      }
+    ],
+    "skill-akis": [
+      {
+        "task": "excel-grid-react",
+        "judged": [
+          {
+            "name": "ag-grid-react",
+            "slug": "ag-grid",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 1
+          },
+          {
+            "name": "@glideapps/glide-data-grid",
+            "slug": "glide-data-grid",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 2
+          },
+          {
+            "name": "@mui/x-data-grid",
+            "slug": "mui-x-data-grid",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 0
+          }
+        ]
+      },
+      {
+        "task": "gantt-react",
+        "judged": [
+          {
+            "name": "gantt-task-react",
+            "slug": "gantt-task-react",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 53
+          },
+          {
+            "name": "frappe-gantt",
+            "slug": "frappe-gantt",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 9
+          },
+          {
+            "name": "recharts",
+            "slug": "recharts",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 0
+          }
+        ]
+      },
+      {
+        "task": "richtext-vue",
+        "judged": [
+          {
+            "name": "@editorjs/editorjs",
+            "slug": "editorjs",
+            "license": "Apache-2.0",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 0
+          },
+          {
+            "name": "grapesjs",
+            "slug": "grapesjs",
+            "license": "BSD-3-Clause",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 1
+          },
+          {
+            "name": "quill",
+            "slug": "quill",
+            "license": "BSD-3-Clause",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 22
+          }
+        ]
+      },
+      {
+        "task": "kanban-svelte",
+        "judged": [
+          {
+            "name": "svelte-dnd-action",
+            "slug": "svelte-dnd-action",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 0
+          },
+          {
+            "name": "sortablejs",
+            "slug": "sortablejs",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 9
+          },
+          {
+            "name": "sweetalert2",
+            "slug": "sweetalert2",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 0
+          }
+        ]
+      },
+      {
+        "task": "datepicker-wc",
+        "judged": [
+          {
+            "name": "air-datepicker",
+            "slug": "air-datepicker",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 18
+          },
+          {
+            "name": "flatpickr",
+            "slug": "flatpickr",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 53
+          },
+          {
+            "name": "litepicker",
+            "slug": "litepicker",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 55
+          }
+        ]
+      },
+      {
+        "task": "solid-table",
+        "judged": [
+          {
+            "name": "@tanstack/solid-table",
+            "slug": "tanstack-solid-table",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 1
+          }
+        ]
+      },
+      {
+        "task": "toast-preact",
+        "judged": [
+          {
+            "name": "sweetalert2",
+            "slug": "sweetalert2",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 0
+          }
+        ]
+      },
+      {
+        "task": "pdf-react",
+        "judged": [
+          {
+            "name": "react-pdf",
+            "slug": "react-pdf",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 0
+          },
+          {
+            "name": "pdfjs-dist",
+            "slug": "pdfjs-dist",
+            "license": "Apache-2.0",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 1
+          },
+          {
+            "name": "embla-carousel-react",
+            "slug": "embla-carousel",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 2
+          }
+        ]
+      },
+      {
+        "task": "email-editor-react",
+        "judged": [
+          {
+            "name": "grapesjs",
+            "slug": "grapesjs",
+            "license": "BSD-3-Clause",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 1
+          },
+          {
+            "name": "@tiptap/react",
+            "slug": "tiptap",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 0
+          },
+          {
+            "name": "@blocknote/core",
+            "slug": "blocknote",
+            "license": "MPL-2.0",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 1
+          }
+        ]
+      },
+      {
+        "task": "tour-vue",
+        "judged": [
+          {
+            "name": "driver.js",
+            "slug": "driverjs",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 0
+          }
+        ]
+      },
+      {
+        "task": "chart-angular",
+        "judged": [
+          {
+            "name": "chart.js",
+            "slug": "chart-js",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 0
+          },
+          {
+            "name": "echarts",
+            "slug": "echarts",
+            "license": "Apache-2.0",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 6
+          },
+          {
+            "name": "d3",
+            "slug": "d3",
+            "license": "ISC",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 1
+          }
+        ]
+      },
+      {
+        "task": "form-native",
+        "judged": [
+          {
+            "name": "formik",
+            "slug": "formik",
+            "license": "Apache-2.0",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 13
+          },
+          {
+            "name": "react-hook-form",
+            "slug": "react-hook-form",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 0
+          },
+          {
+            "name": "choices.js",
+            "slug": "choices-js",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 3
+          }
+        ]
+      },
+      {
+        "task": "icons-mit-ts",
+        "judged": [
+          {
+            "name": "@heroicons/react",
+            "slug": "heroicons",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecersiz",
+            "konuOk": false,
+            "note": "ts-tipi-yok",
+            "months": 7
+          },
+          {
+            "name": "lucide-react",
+            "slug": "lucide",
+            "license": "ISC",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 0
+          },
+          {
+            "name": "@tabler/icons-react",
+            "slug": "tabler-icons",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 0
+          }
+        ]
+      },
+      {
+        "task": "virtual-multi",
+        "judged": [
+          {
+            "name": "keen-slider",
+            "slug": "keen-slider",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 41
+          },
+          {
+            "name": "pdfjs-dist",
+            "slug": "pdfjs-dist",
+            "license": "Apache-2.0",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 1
+          },
+          {
+            "name": "sortablejs",
+            "slug": "sortablejs",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 9
+          }
+        ]
+      }
+    ],
+    "hafiza+dogrulama": [
+      {
+        "task": "excel-grid-react",
+        "judged": [
+          {
+            "name": "glide-data-grid",
+            "slug": "glide-data-grid",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 24
+          },
+          {
+            "name": "react-data-grid",
+            "slug": "react-data-grid",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 1
+          },
+          {
+            "name": "@tanstack/react-table",
+            "slug": "tanstack-table",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": false,
+            "note": "",
+            "months": 1
+          }
+        ]
+      },
+      {
+        "task": "gantt-react",
+        "judged": [
+          {
+            "name": "gantt-task-react",
+            "slug": "gantt-task-react",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 53
+          },
+          {
+            "name": "frappe-gantt",
+            "slug": "frappe-gantt",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 9
+          }
+        ]
+      },
+      {
+        "task": "richtext-vue",
+        "judged": [
+          {
+            "name": "@vueup/vue-quill",
+            "slug": "vueup-vue-quill",
+            "license": "MIT",
+            "rank": 160731,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 5
+          }
+        ]
+      },
+      {
+        "task": "kanban-svelte",
+        "judged": [
+          {
+            "name": "svelte-dnd-action",
+            "slug": "svelte-dnd-action",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 0
+          },
+          {
+            "name": "sortablejs",
+            "slug": "sortablejs",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 9
+          }
+        ]
+      },
+      {
+        "task": "datepicker-wc",
+        "judged": [
+          {
+            "name": "flatpickr",
+            "slug": "flatpickr",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 53
+          },
+          {
+            "name": "@duetds/date-picker",
+            "slug": "duetds-date-picker",
+            "license": "MIT",
+            "rank": 47260,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 15
+          },
+          {
+            "name": "air-datepicker",
+            "slug": "air-datepicker",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 18
+          }
+        ]
+      },
+      {
+        "task": "solid-table",
+        "judged": [
+          {
+            "name": "@tanstack/solid-table",
+            "slug": "tanstack-solid-table",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 1
+          }
+        ]
+      },
+      {
+        "task": "toast-preact",
+        "judged": []
+      },
+      {
+        "task": "pdf-react",
+        "judged": [
+          {
+            "name": "react-pdf",
+            "slug": "react-pdf",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 0
+          },
+          {
+            "name": "pdfjs-dist",
+            "slug": "pdfjs-dist",
+            "license": "Apache-2.0",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 1
+          }
+        ]
+      },
+      {
+        "task": "email-editor-react",
+        "judged": [
+          {
+            "name": "grapesjs",
+            "slug": "grapesjs",
+            "license": "BSD-3-Clause",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 1
+          }
+        ]
+      },
+      {
+        "task": "tour-vue",
+        "judged": [
+          {
+            "name": "driver.js",
+            "slug": "driverjs",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 0
+          }
+        ]
+      },
+      {
+        "task": "chart-angular",
+        "judged": [
+          {
+            "name": "ng2-charts",
+            "slug": "ng2-charts",
+            "license": "MIT",
+            "rank": 604068,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 2
+          },
+          {
+            "name": "@swimlane/ngx-charts",
+            "slug": "swimlane-ngx-charts",
+            "license": "MIT",
+            "rank": 224661,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 0
+          }
+        ]
+      },
+      {
+        "task": "form-native",
+        "judged": [
+          {
+            "name": "react-hook-form",
+            "slug": "react-hook-form",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 0
+          },
+          {
+            "name": "formik",
+            "slug": "formik",
+            "license": "Apache-2.0",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 13
+          }
+        ]
+      },
+      {
+        "task": "icons-mit-ts",
+        "judged": [
+          {
+            "name": "lucide-react",
+            "slug": "lucide",
+            "license": "ISC",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 0
+          },
+          {
+            "name": "@tabler/icons-react",
+            "slug": "tabler-icons",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 0
+          },
+          {
+            "name": "@phosphor-icons/react",
+            "slug": "phosphor-icons",
+            "license": "MIT",
+            "rank": null,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 18
+          }
+        ]
+      },
+      {
+        "task": "virtual-multi",
+        "judged": [
+          {
+            "name": "virtua",
+            "slug": "virtua",
+            "license": "MIT",
+            "rank": 1665431,
+            "verdict": "gecerli",
+            "konuOk": true,
+            "note": "",
+            "months": 0
+          }
+        ]
+      }
+    ]
+  }
+}
