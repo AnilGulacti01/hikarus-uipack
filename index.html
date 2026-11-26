@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="tr">
+<html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Hikarus UIPack — Profesyonel UI paketleri kataloğu</title>
-  <meta name="description" content="Buton, form, tablo, grafik, ikon ve daha fazlası için 2.500+ ücretsiz UI paketi. Kategori, framework ve kaynağa göre filtrele." />
+  <title>Hikarus UIPack — Professional UI package catalog</title>
+  <meta name="description" content="2,500+ free UI packages for buttons, forms, tables, charts, icons and more. Filter by category, framework and source." />
   <link rel="stylesheet" href="assets/styles.css" />
 </head>
 <body>
@@ -16,23 +16,23 @@
       </a>
       <label class="search">
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
-        <input id="q" type="search" placeholder="Ara: buton, form, dashboard, ikon…" autocomplete="off" aria-label="Paket ara" />
+        <input id="q" type="search" placeholder="Search: button, form, dashboard, icon…" autocomplete="off" aria-label="Search packages" />
         <kbd>/</kbd>
       </label>
       <nav class="topnav">
-        <a href="#katalog">Katalog</a>
-        <a href="#nasil">Nasıl kullanılır</a>
+        <a href="#katalog">Catalog</a>
+        <a href="#nasil">How it works</a>
       </nav>
     </div>
   </header>
 
   <section class="hero">
     <div class="wrap">
-      <p class="eyebrow"><span id="total-label">2.300+</span> paket · tamamı ücretsiz</p>
-      <h1>Profesyonel UI paketleri,<br /><span>tek arama kutusunda.</span></h1>
+      <p class="eyebrow"><span id="total-label">2,300+</span> packages · all free</p>
+      <h1>Professional UI packages,<br /><span>in one search box.</span></h1>
       <p class="lede">
-        Butondan veri tablosuna, grafikten ikon setine kadar internetteki UI kütüphaneleri.
-        Hepsi ücretsiz lisanslı: elle seçilmiş seçki + npm registry taraması. Kurulum komutunu kopyala.
+        From buttons to data tables, charts to icon sets — the web's UI libraries in one place.
+        All free to use: a hand-picked selection plus an npm registry scan. Copy the install command.
       </p>
       <div class="stat-row" id="stats" aria-live="polite"></div>
     </div>
@@ -40,12 +40,12 @@
 
   <main class="wrap" id="katalog">
     <div class="filters">
-      <div class="chips" id="kind-chips" role="group" aria-label="Kategori"></div>
+      <div class="chips" id="kind-chips" role="group" aria-label="Category"></div>
       <div class="selects">
         <label class="select">
           <span>Framework</span>
           <select id="fw">
-            <option value="">Hepsi</option>
+            <option value="">All</option>
             <option value="react">React</option>
             <option value="vue">Vue</option>
             <option value="svelte">Svelte</option>
@@ -54,13 +54,13 @@
             <option value="preact">Preact</option>
             <option value="wc">Web Components</option>
             <option value="native">React Native</option>
-            <option value="any">Framework-agnostik</option>
+            <option value="any">Framework-agnostic</option>
           </select>
         </label>
         <label class="select">
-          <span>Stil</span>
+          <span>Style</span>
           <select id="style">
-            <option value="">Hepsi</option>
+            <option value="">All</option>
             <option value="headless">Headless</option>
             <option value="styled">Styled</option>
             <option value="tailwind">Tailwind</option>
@@ -70,68 +70,68 @@
           </select>
         </label>
         <label class="select">
-          <span>Kaynak</span>
+          <span>Source</span>
           <select id="source">
-            <option value="">Hepsi</option>
-            <option value="curated">Seçki</option>
-            <option value="npm">npm taraması</option>
+            <option value="">All</option>
+            <option value="curated">Curated</option>
+            <option value="npm">npm scan</option>
           </select>
         </label>
         <label class="select">
-          <span>Sırala</span>
+          <span>Sort</span>
           <select id="sort">
-            <option value="popular">Popüler</option>
-            <option value="downloads">Haftalık indirme</option>
-            <option value="name">İsim (A–Z)</option>
+            <option value="popular">Popular</option>
+            <option value="downloads">Weekly downloads</option>
+            <option value="name">Name (A–Z)</option>
           </select>
         </label>
-        <button class="reset" id="reset" type="button">Sıfırla</button>
+        <button class="reset" id="reset" type="button">Reset</button>
       </div>
     </div>
 
     <div class="result-line">
       <p id="result-count" aria-live="polite"></p>
-      <p class="hint">Karta tıkla → kurulum ve detay</p>
+      <p class="hint">Click a card → install and details</p>
     </div>
 
     <div class="grid" id="grid"></div>
-    <button class="load-more" id="load-more" type="button" hidden>Daha fazla göster</button>
+    <button class="load-more" id="load-more" type="button" hidden>Show more</button>
     <div class="empty" id="empty" hidden>
-      <p>Bu filtrelerle paket bulunamadı.</p>
-      <button class="reset" id="empty-reset" type="button">Filtreleri temizle</button>
+      <p>No packages match these filters.</p>
+      <button class="reset" id="empty-reset" type="button">Clear filters</button>
     </div>
   </main>
 
   <section class="wrap howto" id="nasil">
-    <h2>Nasıl kullanılır?</h2>
+    <h2>How it works</h2>
     <div class="howto-grid">
       <article>
         <span class="step">01</span>
-        <h3>Seç</h3>
-        <p>Kategori ve framework'e göre daralt. Görünüm değil, ihtiyaç odaklı seç: headless mı, hazır tema mı?</p>
+        <h3>Pick</h3>
+        <p>Narrow by category and framework. Choose by need, not looks: headless or a ready-made theme?</p>
       </article>
       <article>
         <span class="step">02</span>
-        <h3>Kopyala</h3>
-        <p>Karttaki kurulum komutunu al. Kopyala-yapıştır kitlerinde bileşeni doğrudan projeye taşı.</p>
+        <h3>Copy</h3>
+        <p>Grab the install command from the card. For copy-paste kits, move the component straight into your project.</p>
       </article>
       <article>
         <span class="step">03</span>
-        <h3>Agent'a ver</h3>
-        <p>Bu katalog aynı zamanda bir agent skill: <code>hikarus-uipack</code> ile agent uygun paketi kendisi arar.</p>
+        <h3>Hand it to your agent</h3>
+        <p>This catalog is also an agent skill: with <code>hikarus-uipack</code> the agent finds a fitting package itself.</p>
       </article>
     </div>
   </section>
 
   <footer class="site-footer">
     <div class="wrap">
-      <p>Hikarus UIPack — yerel, tek dosyalık katalog. Veri: <code>data/*.json</code> · tüm kayıtlar ücretsiz; 11'i özel lisanslı</p>
-      <p class="muted">Seçki elle doğrulanır; “npm taraması” kayıtları registry'den otomatik gelir, bireysel incelenmemiştir.</p>
+      <p>Hikarus UIPack — a local, single-file catalog. Data: <code>data/*.json</code> · all records are free; 11 have custom licenses</p>
+      <p class="muted">Curated entries are hand-verified; “npm scan” records come straight from the registry and are not individually reviewed.</p>
     </div>
   </footer>
 
   <dialog id="detail" class="detail">
-    <button class="close" id="close-detail" type="button" aria-label="Kapat">×</button>
+    <button class="close" id="close-detail" type="button" aria-label="Close">×</button>
     <div id="detail-body"></div>
   </dialog>
 

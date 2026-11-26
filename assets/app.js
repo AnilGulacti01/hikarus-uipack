@@ -6,25 +6,25 @@
   var PAGE = 60;
 
   var KIND_LABELS = {
-    "design-system": "Tasarım Sistemi",
+    "design-system": "Design System",
     headless: "Headless / Primitives",
     "tailwind-kit": "Tailwind Kit",
     "css-framework": "CSS Framework",
-    chart: "Grafik",
-    icon: "İkon",
-    animation: "Animasyon / 3D",
-    table: "Tablo / Data Grid",
+    chart: "Chart",
+    icon: "Icon",
+    animation: "Animation / 3D",
+    table: "Table / Data Grid",
     form: "Form & Input",
-    overlay: "Modal & Menü",
-    notification: "Bildirim / Toast",
-    editor: "Editör",
-    media: "Medya / Liste",
-    tour: "Tur / Onboarding",
-    upload: "Dosya Yükleme",
-    date: "Tarih & Takvim",
-    admin: "Admin Şablon",
-    mobile: "Mobil / Native",
-    ai: "AI Arayüzü"
+    overlay: "Modal & Menu",
+    notification: "Notification / Toast",
+    editor: "Editor",
+    media: "Media / List",
+    tour: "Tour / Onboarding",
+    upload: "File Upload",
+    date: "Date & Calendar",
+    admin: "Admin Template",
+    mobile: "Mobile / Native",
+    ai: "AI Interface"
   };
   var KIND_ORDER = Object.keys(KIND_LABELS);
   var FW_LABELS = {
@@ -37,8 +37,8 @@
     vanilla: "Vanilla",
     wc: "Web Comp.",
     native: "RN",
-    any: "Agnostik",
-    multi: "Çoklu"
+    any: "Agnostic",
+    multi: "Multi"
   };
   var STYLE_LABELS = {
     headless: "Headless",
@@ -79,13 +79,13 @@
   }
 
   function lower(value) {
-    return String(value).toLocaleLowerCase("tr");
+    return String(value).toLocaleLowerCase("en");
   }
 
   function installCommand(item) {
     if (item.install) return item.install;
     if (item.npm) return "npm i " + item.npm;
-    return "Kaynak siteye git → kopyala";
+    return "Visit the source site → copy";
   }
 
   function searchable(item) {
@@ -105,7 +105,7 @@
   }
 
   function byName(a, b) {
-    return a.name.localeCompare(b.name, "tr");
+    return a.name.localeCompare(b.name, "en");
   }
 
   function byPopular(a, b) {
@@ -143,11 +143,11 @@
     var curated = DATA.filter(function (i) { return !i.auto; }).length;
     var auto = DATA.length - curated;
     el.stats.innerHTML =
-      "<span><b>" + DATA.length + "</b> paket</span>" +
-      "<span><b>" + curated + "</b> elle seçilmiş</span>" +
-      "<span><b>" + auto + "</b> npm taraması</span>" +
-      "<span><b>%100</b> ücretsiz</span>";
-    if (el.totalLabel) el.totalLabel.textContent = DATA.length.toLocaleString("tr-TR");
+      "<span><b>" + DATA.length.toLocaleString("en-US") + "</b> packages</span>" +
+      "<span><b>" + curated + "</b> hand-picked</span>" +
+      "<span><b>" + auto.toLocaleString("en-US") + "</b> npm scan</span>" +
+      "<span><b>100%</b> free</span>";
+    if (el.totalLabel) el.totalLabel.textContent = DATA.length.toLocaleString("en-US");
   }
 
   function renderChips() {
@@ -156,7 +156,7 @@
       item.kinds.forEach(function (kind) { counts[kind] = (counts[kind] || 0) + 1; });
     });
     var kinds = KIND_ORDER.filter(function (kind) { return counts[kind]; });
-    var html = '<button class="chip' + (state.kind ? "" : " active") + '" data-kind="" type="button">Tümü <b>' + DATA.length + "</b></button>";
+    var html = '<button class="chip' + (state.kind ? "" : " active") + '" data-kind="" type="button">All <b>' + DATA.length + "</b></button>";
     kinds.forEach(function (kind) {
       html += '<button class="chip' + (state.kind === kind ? " active" : "") + '" data-kind="' + kind + '" type="button">' +
         esc(KIND_LABELS[kind]) + " <b>" + counts[kind] + "</b></button>";
@@ -175,11 +175,11 @@
       ? '<a href="https://www.npmjs.com/package/' + esc(item.npm) + '" target="_blank" rel="noopener" data-stop="1">npm ↗</a>'
       : "";
     var badge = item.auto
-      ? '<span class="src npm" title="npm registry taraması">npm</span>'
-      : '<span class="src curated">seçki</span>';
-    if (item.deprecated) badge += '<span class="src npm" title="Kullanımdan kalkmış">⚠</span>';
-    return '<article class="card" tabindex="0" role="button" data-slug="' + esc(item.slug) + '" aria-label="' + esc(item.name) + ' detayı">' +
-      '<div class="card-top"><h3>' + esc(item.name) + (item.popular ? ' <span class="star" title="Popüler seçim">★</span>' : "") + "</h3>" + badge + "</div>" +
+      ? '<span class="src npm" title="npm registry scan">npm</span>'
+      : '<span class="src curated">curated</span>';
+    if (item.deprecated) badge += '<span class="src npm" title="Deprecated">⚠</span>';
+    return '<article class="card" tabindex="0" role="button" data-slug="' + esc(item.slug) + '" aria-label="' + esc(item.name) + ' details">' +
+      '<div class="card-top"><h3>' + esc(item.name) + (item.popular ? ' <span class="star" title="Popular pick">★</span>' : "") + "</h3>" + badge + "</div>" +
       '<p class="desc">' + esc(item.desc) + "</p>" +
       '<div class="card-tags">' + tags + "</div>" +
       '<div class="card-foot"><div class="fw-list">' + fws + "</div>" +
@@ -193,10 +193,10 @@
     el.grid.innerHTML = visible.map(cardHTML).join("");
     el.empty.hidden = all.length > 0;
     el.count.innerHTML = all.length > visible.length
-      ? "<b>" + all.length + "</b> paketten ilk <b>" + visible.length + "</b> gösteriliyor"
-      : "<b>" + all.length + "</b> paket" + (state.kind ? " · " + esc(KIND_LABELS[state.kind]) : "");
+      ? "Showing the first <b>" + visible.length + "</b> of <b>" + all.length.toLocaleString("en-US") + "</b> packages"
+      : "<b>" + all.length.toLocaleString("en-US") + "</b> packages" + (state.kind ? " · " + esc(KIND_LABELS[state.kind]) : "");
     el.loadMore.hidden = all.length <= state.shown;
-    el.loadMore.textContent = "Daha fazla göster (+" + Math.min(PAGE, all.length - state.shown) + ")";
+    el.loadMore.textContent = "Show more (+" + Math.min(PAGE, all.length - state.shown) + ")";
   }
 
   function refresh() {
@@ -208,25 +208,25 @@
     var item = DATA.filter(function (i) { return i.slug === slug; })[0];
     if (!item) return;
     var rows = [
-      ["Kategori", item.kinds.map(function (k) { return KIND_LABELS[k] || k; }).join(", ")],
-      ["Uyumluluk", compatOf(item).map(function (fw) { return FW_LABELS[fw] || fw; }).join(", ")],
-      ["Stil / Dil", [STYLE_LABELS[item.style] || item.style || "—", (item.langs || []).join("/")].filter(Boolean).join(" · ")],
-      ["Sürüm", item.version || "—"],
-      ["Kaynak", item.auto ? "npm taraması" : "elle seçilmiş"],
-      ["Lisans", esc(item.license || "ücretsiz") + (item.licenseStatus === "custom" ? ' <span class="muted">(özel — kullanım şartı var)</span>' : "")],
-      ["npm", item.npm ? "<code>" + esc(item.npm) + "</code>" : "Paket yok (kopyala-yapıştır)"]
+      ["Category", item.kinds.map(function (k) { return KIND_LABELS[k] || k; }).join(", ")],
+      ["Compatibility", compatOf(item).map(function (fw) { return FW_LABELS[fw] || fw; }).join(", ")],
+      ["Style / Language", [STYLE_LABELS[item.style] || item.style || "—", (item.langs || []).join("/")].filter(Boolean).join(" · ")],
+      ["Version", item.version || "—"],
+      ["Source", item.auto ? "npm scan" : "hand-picked"],
+      ["License", esc(item.license || "free") + (item.licenseStatus === "custom" ? ' <span class="muted">(custom — usage terms apply)</span>' : "")],
+      ["npm", item.npm ? "<code>" + esc(item.npm) + "</code>" : "No package (copy-paste)"]
     ];
-    if (item.auto && item.rank) rows.push(["Haftalık indirme", "~" + item.rank.toLocaleString("tr-TR")]);
+    if (item.auto && item.rank) rows.push(["Weekly downloads", "~" + item.rank.toLocaleString("en-US")]);
     el.detailBody.innerHTML =
       '<h2>' + esc(item.name) + "</h2>" +
       '<p class="d-desc">' + esc(item.desc) + "</p>" +
-      '<div class="install-box"><code>' + esc(installCommand(item)) + '</code><button class="copy" type="button" data-copy="' + esc(installCommand(item)) + '">Kopyala</button></div>' +
+      '<div class="install-box"><code>' + esc(installCommand(item)) + '</code><button class="copy" type="button" data-copy="' + esc(installCommand(item)) + '">Copy</button></div>' +
       '<dl class="d-rows">' + rows.map(function (row) {
         return '<div class="d-row"><dt>' + row[0] + "</dt><dd>" + row[1] + "</dd></div>";
       }).join("") + "</dl>" +
       '<div class="detail-actions">' +
-      '<a class="btn primary" href="' + esc(item.url) + '" target="_blank" rel="noopener">Dokümantasyona git ↗</a>' +
-      (item.npm ? '<a class="btn" href="https://www.npmjs.com/package/' + esc(item.npm) + '" target="_blank" rel="noopener">npm sayfası</a>' : "") +
+      '<a class="btn primary" href="' + esc(item.url) + '" target="_blank" rel="noopener">Go to documentation ↗</a>' +
+      (item.npm ? '<a class="btn" href="https://www.npmjs.com/package/' + esc(item.npm) + '" target="_blank" rel="noopener">npm page</a>' : "") +
       "</div>";
     if (typeof el.dialog.showModal === "function") el.dialog.showModal();
     else el.dialog.setAttribute("open", "");
@@ -303,10 +303,10 @@
     var copy = event.target.closest("[data-copy]");
     if (copy) {
       copyText(copy.getAttribute("data-copy")).then(function () {
-        copy.textContent = "Kopyalandı";
+        copy.textContent = "Copied";
         copy.classList.add("done");
         setTimeout(function () {
-          copy.textContent = "Kopyala";
+          copy.textContent = "Copy";
           copy.classList.remove("done");
         }, 1600);
       });
